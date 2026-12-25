@@ -1,0 +1,98 @@
+# 진접 하이스포츠센터 홍보 홈페이지 (단일 페이지)
+
+> 한곳에서 배우고, 안전하게 귀가하는 **진접 하이스포츠센터(하이유소년스포츠센터)** 홍보 전용 1페이지.
+> 외부 라이브러리·빌드 도구 없이 `index.html` 하나로 동작하는 정적 사이트입니다. (Google SEO·구조화 데이터·Open Graph 포함)
+
+## 1. 폴더 구성
+
+| 파일 | 설명 |
+|---|---|
+| `index.html` | 홈페이지 본체 (HTML + CSS + 최소 JS 인라인, 반응형·모바일 우선) |
+| `robots.txt` | 검색 크롤링 허용 + 사이트맵 위치 |
+| `sitemap.xml` | 사이트맵 (이미지 5장 포함) |
+| `README.md` | 이 문서 |
+| `images/hero-banner.png` | 대표 배너 (원본) + `hero-banner.webp` (최적화) |
+| `images/haidal-trio.png` | 하이달 삼총사 (원본) + `haidal-trio.webp` |
+| `images/winter-special.png` | 겨울방학 썸네일 (원본) + `winter-special.webp` |
+| `images/haidal-main.jpg` | 하이달 마스코트 (원본) + `haidal-main.webp` |
+| `images/homerundal.jpg` | 홈런달의 타격 준비 (원본) + `homerundal.webp` |
+
+- 페이지는 `<picture>`로 **WebP를 먼저** 불러오고, 지원하지 않는 브라우저에서는 원본 PNG/JPG로 자동 대체됩니다.
+- 이미지 경로는 모두 상대 경로(`images/...`)라서 어떤 호스팅(Vercel·GitHub Pages·Netlify 등)에 올려도 그대로 동작합니다.
+
+## 2. 배포 전에 꼭 할 일 — 자리표시자(placeholder) 주소 바꾸기
+
+`index.html`, `robots.txt`, `sitemap.xml` 안의 **`https://example.com`** 은 실제 주소가 아닌 자리표시자입니다.
+배포 후 받은 실제 주소(예: `https://hisports-promo-site.vercel.app`)로 아래처럼 한 번에 바꿀 수 있습니다.
+
+```bash
+cd documents/hisports-promo-site
+grep -rl --exclude=README.md 'https://example.com' . | xargs sed -i 's#https://example.com#https://<실제-주소>#g'
+# 확인
+grep -rn 'example.com' index.html robots.txt sitemap.xml
+```
+
+바꿔야 하는 곳:
+- `index.html` — `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD 2개(`url`·`@id`·`image`)
+- `robots.txt` — `Sitemap:` 줄
+- `sitemap.xml` — `<loc>`와 `<image:loc>` 전체
+
+> 실제 주소가 정해지기 전에는 이 상태로 배포해도 화면은 정상적으로 보입니다. 다만 검색엔진 정식 등록 전에 반드시 주소를 바꿔 다시 배포하세요.
+
+## 3. Vercel 배포 (둘 중 편한 방법 하나)
+
+### 방법 A — GitHub 저장소 + Vercel 가져오기 (수정할 때마다 자동 재배포, 추천)
+```bash
+cd documents/hisports-promo-site
+git init
+git add .
+git commit -m "진접 하이스포츠센터 홍보 홈페이지"
+gh repo create hisports-promo-site --public --source=. --push
+```
+1. https://vercel.com/new 접속 → `hisports-promo-site` 저장소 **Import**
+2. Framework Preset: **Other**, Build Command·Output Directory는 비워 두기 (정적 파일 그대로 배포)
+3. **Deploy** → `https://hisports-promo-site.vercel.app` 형태의 주소 발급
+4. 위 2번의 `sed` 명령으로 주소를 바꾸고 `git add -A && git commit -m "실제 주소 반영" && git push` → 자동 재배포
+
+### 방법 B — Vercel CLI로 폴더만 바로 올리기
+```bash
+cd documents/hisports-promo-site
+npx vercel login     # 처음 한 번
+npx vercel --prod    # 질문에는 기본값(Enter)으로 진행
+```
+배포가 끝나면 출력된 Production 주소를 복사해 2번의 `sed` 명령으로 바꾸고 다시 `npx vercel --prod` 실행.
+
+### 방법 C — 코드 없이 드래그 & 드롭
+Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 놓으면 즉시 주소가 나옵니다. (Vercel을 쓰려면 A 또는 B 권장)
+
+## 4. Google Search Console 등록 (배포 후)
+
+1. https://search.google.com/search-console 접속 → **속성 추가**
+   - **URL 접두어** 방식 선택 → 실제 주소 입력 (예: `https://hisports-promo-site.vercel.app/`)
+2. **소유권 확인** — 가장 쉬운 방법은 **HTML 태그**
+   - Search Console이 주는 `<meta name="google-site-verification" ...>` 한 줄을 복사
+   - `index.html`의 `<head>` 안 `<meta name="robots" ...>` 근처에 붙여넣고 다시 배포
+   - Search Console에서 **확인** 클릭
+   - (커스텀 도메인을 연결했다면 **도메인** 속성 + DNS TXT 레코드 방식도 가능)
+3. 왼쪽 메뉴 **색인 생성 → Sitemaps** → `sitemap.xml` 입력 후 **제출**
+   - 예: `https://hisports-promo-site.vercel.app/sitemap.xml`
+4. 상단 검색창(**URL 검사**)에 홈 주소를 붙여넣고 **색인 생성 요청**
+5. (권장) https://search.google.com/test/rich-results 에서 주소를 넣어 구조화 데이터(`SportsActivityLocation`, `FAQPage`) 오류가 없는지 확인
+
+### 참고 — 검색 노출을 더 확실하게
+- **Google 비즈니스 프로필(구글 지도)** 에 `진접 하이스포츠센터`, 주소 `경기도 남양주시 진접읍 주곡로 129`, 전화 `031-559-1133`, 영업시간 `월~금 13:00~21:00`을 등록하면 구글 검색·지도 상단에 바로 노출됩니다.
+- 네이버 검색은 네이버 블로그(`https://blog.naver.com/hisportscenter`)와 네이버 플레이스가 중심입니다. 이 홈페이지는 블로그와 서로 링크로 이어져 있습니다.
+
+## 5. 페이지에 담긴 사실 정보 (검증된 내용만)
+
+| 항목 | 내용 |
+|---|---|
+| 상호 | 진접 하이스포츠센터 (하이유소년스포츠센터) |
+| 주소 | 경기도 남양주시 진접읍 주곡로 129 (주곡초등학교 뒷편) · 우편번호 12051 |
+| 전화 | 031-559-1133 |
+| 운영 시간 | 평일 13:00 ~ 21:00 |
+| 종목·대상 | 태권도 · 풋살(축구) · 야구 · 유아(학교)체육 / 유치·초·중·고 |
+| 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
+| 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` · 비영리민간단체 하이스포츠클럽 `https://kscf123.imweb.me` |
+
+**의도적으로 넣지 않은 것**: 수강료·할인율·정확한 시간표·지도자(코치) 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다.

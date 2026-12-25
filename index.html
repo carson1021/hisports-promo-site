@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!--
+  진접 하이스포츠센터 (하이유소년스포츠센터) 홍보 홈페이지 — 단일 페이지
+  ────────────────────────────────────────────────────────────────
+  ※ 배포 안내
+  이 파일의 https://example.com 은 '자리표시자(placeholder)' 주소입니다.
+  Vercel · GitHub Pages · Netlify 등에 배포한 뒤, 실제 주소로
+  index.html / robots.txt / sitemap.xml 안의 https://example.com 을
+  모두 바꿔 주세요. (자세한 절차는 같은 폴더의 README.md 참고)
+-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- ===== 기본 SEO ===== -->
+  <title>진접 하이스포츠센터 | 태권도·풋살·야구·유아체육 전문 (하이유소년스포츠센터)</title>
+  <meta name="description" content="남양주 진접 하이스포츠센터(하이유소년스포츠센터). 태권도·풋살(축구)·야구·유아체육을 한곳에서 배우고, 매회 동승자 탑승 보장 안전 셔틀로 등·하원합니다. 진접 겨울방학특강 상담 031-559-1133. 경기도 남양주시 진접읍 주곡로 129, 주곡초등학교 뒷편.">
+  <meta name="keywords" content="남양주 진접 하이스포츠센터, 하이유소년스포츠센터, 진접 태권도, 진접 풋살, 진접 야구, 진접 유아체육, 진접 겨울방학특강, 주곡초등학교, 진접 어린이 셔틀 동승자, 진접 축구, 진접 학교체육, 남양주 진접 유소년 스포츠, 진접 태권도장, 진접 풋살장, 진접 야구교실, 하이달">
+  <meta name="author" content="진접 하이스포츠센터 (하이유소년스포츠센터)">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0F2342">
+  <meta name="format-detection" content="telephone=yes">
+  <meta name="geo.region" content="KR-41">
+  <meta name="geo.placename" content="경기도 남양주시 진접읍">
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- ===== Open Graph / 소셜 공유 ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="진접 하이스포츠센터 (하이유소년스포츠센터)">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="진접 하이스포츠센터 | 태권도·풋살·야구·유아체육 전문">
+  <meta property="og:description" content="태권도·풋살(축구)·야구·유아체육을 한곳에서! 매회 동승자 탑승 보장 안전 셔틀로 등·하원합니다. 남양주 진접읍 주곡로 129(주곡초등학교 뒷편) · 상담 031-559-1133">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="https://example.com/images/hero-banner.png">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="756">
+  <meta property="og:image:alt" content="진접 하이스포츠센터 타이틀 배너 — 태권도·풋살·야구·유아체육, 매회 동승자 탑승 보장, 주곡초등학교 뒷편">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="진접 하이스포츠센터 | 태권도·풋살·야구·유아체육 전문">
+  <meta name="twitter:description" content="태권도·풋살(축구)·야구·유아체육을 한곳에서! 매회 동승자 탑승 보장 안전 셔틀. 남양주 진접읍 주곡로 129 · 031-559-1133">
+  <meta name="twitter:image" content="https://example.com/images/hero-banner.png">
+
+  <!-- ===== 파비콘 (인라인 SVG) ===== -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2342'/%3E%3Cpath d='M14 16h8v12h10V16h8v32h-8V36H22v12h-8z' fill='%23fff'/%3E%3Ccircle cx='47' cy='22' r='6' fill='%23F5B700'/%3E%3C/svg%3E">
+
+  <!-- ===== 웹폰트: Pretendard (CDN, 실패 시 시스템 한글 폰트로 대체) ===== -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+  <!-- ===== 대표 이미지 미리 불러오기 (LCP 최적화) ===== -->
+  <link rel="preload" as="image" href="images/hero-banner.webp" type="image/webp">
+
+  <!-- ===== Schema.org 구조화 데이터 1: 지역 스포츠 시설 ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "@id": "https://example.com/#center",
+    "name": "진접 하이스포츠센터 (하이유소년스포츠센터)",
+    "alternateName": ["진접 하이스포츠센터", "하이유소년스포츠센터"],
+    "description": "경기도 남양주시 진접읍 주곡로 129(주곡초등학교 뒷편)에 위치한 유소년 스포츠 전문 센터. 태권도·풋살(축구)·야구·유아(학교)체육을 유치·초·중·고 대상으로 운영하며, 매회 동승자 탑승 보장 안전 등·하원을 제공합니다.",
+    "url": "https://example.com/",
+    "image": [
+      "https://example.com/images/hero-banner.png",
+      "https://example.com/images/haidal-trio.png",
+      "https://example.com/images/winter-special.png"
+    ],
+    "telephone": "031-559-1133",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "진접읍 주곡로 129",
+      "addressLocality": "남양주시",
+      "addressRegion": "경기도",
+      "postalCode": "12051",
+      "addressCountry": "KR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "13:00",
+        "closes": "21:00"
+      }
+    ],
+    "sameAs": [
+      "https://blog.naver.com/hisportscenter",
+      "https://kscf123.imweb.me"
+    ],
+    "sport": ["태권도", "풋살", "축구", "야구", "유아체육", "학교체육"],
+    "areaServed": {
+      "@type": "Place",
+      "name": "경기도 남양주시 진접읍"
+    }
+  }
+  </script>
+
+  <!-- ===== Schema.org 구조화 데이터 2: 자주 묻는 질문 (페이지 내 FAQ와 동일 내용) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "수강료와 시간표는 어떻게 확인하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "정확한 수강료·시간표·반 편성은 전화 상담(031-559-1133) 또는 네이버 블로그 최신 공지에서 안내받으실 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "셔틀은 어떻게 운행되나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "차량 운행 시 매회 동승자가 함께 탑승해 아이들의 안전한 등·하원을 책임집니다. 운행 노선과 시간은 전화 상담으로 확인해 주세요."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "어떤 연령대가 수업을 들을 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "유치부·초등·중·고등 학생을 대상으로 태권도·풋살(축구)·야구·유아(학교)체육을 운영합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "센터 위치와 운영 시간을 알려 주세요.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "경기도 남양주시 진접읍 주곡로 129(주곡초등학교 뒷편)에 있으며, 평일 13:00~21:00 운영합니다. 토·일·공휴일 운영 여부는 전화 상담으로 확인해 주세요."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* =========================================================
+       1. 디자인 토큰 & 기본 리셋
+       ========================================================= */
+    :root {
+      --navy: #0F2342;
+      --navy-600: #1B3A6B;
+      --navy-900: #0A1830;
+      --red: #D9262E;
+      --red-dark: #B71C24;
+      --gold: #F5B700;
+      --gold-light: #FFD75E;
+      --gold-dark: #94700A;
+      --white: #FFFFFF;
+      --slate: #F5F7FA;
+      --ink: #13213A;
+      --muted: #5A6A85;
+      --line: #E3E9F2;
+      --radius: 22px;
+      --radius-sm: 14px;
+      --shadow: 0 10px 30px rgba(15, 35, 66, .09);
+      --shadow-lg: 0 26px 54px rgba(15, 35, 66, .18);
+      --maxw: 1180px;
+      --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--white);
+      font-size: 16px;
+      line-height: 1.65;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    h1, h2, h3, h4, p, ul, ol, figure, figcaption { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    picture { display: block; }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--maxw);
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -70px;
+      z-index: 1000;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      transition: top .2s ease;
+    }
+    .skip-link:focus { top: 12px; }
+
+    /* 아이콘 (SVG 스프라이트) */
+    .icon {
+      width: 1.25em;
+      height: 1.25em;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vertical-align: -0.18em;
+    }
+    .icon-sm { width: 1em; height: 1em; }
+
+    /* =========================================================
+       2. 버튼
+       ========================================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border: 2px solid transparent;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: .98rem;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn-primary {
+      background: var(--red);
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(217, 38, 46, .28);
+    }
+    .btn-primary:hover { background: var(--red-dark); box-shadow: 0 14px 28px rgba(217, 38, 46, .32); }
+
+    .btn-accent {
+      background: var(--gold);
+      color: var(--navy);
+      box-shadow: 0 10px 22px rgba(245, 183, 0, .30);
+    }
+    .btn-accent:hover { background: #FFC61A; }
+
+    .btn-outline {
+      background: #fff;
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, .06);
+      border-color: rgba(255, 255, 255, .55);
+      color: #fff;
+    }
+    .btn-outline-light:hover { background: #fff; border-color: #fff; color: var(--navy); }
+
+    .btn-ghost {
+      background: #fff;
+      border-color: #CDD9EA;
+      color: var(--navy);
+    }
+    .btn-ghost:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+    .btn-kakao { background: #FEE500; color: #3B1E1E; box-shadow: 0 8px 18px rgba(254, 229, 0, .35); }
+    .btn-kakao:hover { background: #F5DC00; }
+
+    .btn-naver { background: #03C75A; color: #fff; box-shadow: 0 8px 18px rgba(3, 199, 90, .25); }
+    .btn-naver:hover { background: #02B352; }
+
+    .btn-sm { padding: 10px 18px; font-size: .9rem; }
+
+    /* =========================================================
+       3. 헤더 (sticky)
+       ========================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, .92);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid transparent;
+      transition: box-shadow .25s ease, border-color .25s ease;
+    }
+    .site-header.is-scrolled {
+      border-bottom-color: var(--line);
+      box-shadow: 0 6px 24px rgba(15, 35, 66, .08);
+    }
+
+    .header-inner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-right: auto;
+      min-width: 0;
+      border-radius: 12px;
+    }
+    .brand-mark { width: 40px; height: 40px; flex: none; }
+    .brand-mark svg { display: block; width: 100%; height: 100%; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.18; min-width: 0; }
+    .brand-text strong {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+    .brand-text small {
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .01em;
+      color: var(--red);
+      white-space: nowrap;
+    }
+
+    .main-nav { display: flex; align-items: center; gap: 2px; }
+    .main-nav a {
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: .94rem;
+      font-weight: 700;
+      color: var(--navy);
+      white-space: nowrap;
+      transition: background-color .2s ease, color .2s ease;
+    }
+    .main-nav a:hover { background: #EEF3FA; }
+    .main-nav a.active { background: #FDECEC; color: var(--red); }
+
+    .header-cta { white-space: nowrap; }
+
+    .nav-toggle {
+      display: none;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    .nav-toggle .icon { width: 22px; height: 22px; }
+    .nav-toggle .icon-close { display: none; }
+    .site-header.nav-open .nav-toggle .icon-menu { display: none; }
+    .site-header.nav-open .nav-toggle .icon-close { display: block; }
+
+    /* =========================================================
+       4. 공통 섹션
+       ========================================================= */
+    .section { position: relative; padding: 88px 0; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #FDECEC;
+      color: var(--red);
+      font-size: .83rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+      line-height: 1.3;
+    }
+    .eyebrow .icon { width: 16px; height: 16px; }
+    .eyebrow--gold { background: rgba(245, 183, 0, .18); color: var(--gold-light); }
+    .eyebrow--sky { background: #E3F0FD; color: #1F6BB0; }
+
+    .section-head {
+      max-width: 780px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+    .section-head .eyebrow { margin-bottom: 14px; }
+
+    .section-title {
+      font-size: clamp(1.62rem, 3vw, 2.35rem);
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+    }
+    .section-lead {
+      margin-top: 14px;
+      font-size: 1.02rem;
+      line-height: 1.72;
+      color: var(--muted);
+    }
+    .section-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      max-width: 780px;
+      margin: 28px auto 0;
+      font-size: .9rem;
+      line-height: 1.65;
+      color: var(--muted);
+      text-align: left;
+    }
+    .section-note .icon { width: 18px; height: 18px; margin-top: 3px; color: var(--red); }
+
+    .text-accent { color: var(--red); }
+    .nowrap { white-space: nowrap; }
+    .btn-extra { white-space: nowrap; }
+
+    /* =========================================================
+       5. 히어로
+       ========================================================= */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 46px 0 68px;
+      background: linear-gradient(180deg, #EAF2FD 0%, #F7FAFF 55%, #FFFFFF 100%);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -200px;
+      right: -160px;
+      width: 560px;
+      height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 183, 0, .24), rgba(245, 183, 0, 0) 68%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: -240px;
+      left: -180px;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 38, 46, .13), rgba(217, 38, 46, 0) 68%);
+      pointer-events: none;
+    }
+    .hero .container { position: relative; z-index: 1; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.8vw, 3.05rem);
+      font-weight: 900;
+      line-height: 1.24;
+      letter-spacing: -0.035em;
+      color: var(--navy);
+    }
+    .hero h1 .hero-brand { color: var(--red); }
+
+    .hero-sub {
+      margin-top: 16px;
+      font-size: clamp(1rem, 1.5vw, 1.16rem);
+      font-weight: 700;
+      color: #31456B;
+    }
+
+    .trust-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .trust-badges li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border: 1px solid #DBE5F2;
+      border-radius: 999px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(15, 35, 66, .06);
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+    .trust-badges .icon { width: 18px; height: 18px; color: var(--red); }
+    .trust-badges li:nth-child(2) .icon { color: #1E8E5A; }
+    .trust-badges li:nth-child(3) .icon { color: var(--gold-dark); }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      font-size: .88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .hero-note .icon { width: 17px; height: 17px; color: var(--navy-600); }
+
+    .hero-media { position: relative; }
+    .hero-media::before {
+      content: "";
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      right: -14px;
+      bottom: -14px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, var(--red) 0%, var(--gold) 100%);
+      z-index: 0;
+    }
+    .hero-media picture {
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      border: 5px solid #fff;
+      border-radius: 24px;
+      background: #fff;
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-media img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    /* =========================================================
+       6. 핵심 강점 3카드
+       ========================================================= */
+    .strengths { background: #fff; }
+
+    .strength-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .strength-card {
+      position: relative;
+      overflow: hidden;
+      padding: 32px 26px 28px;
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--red);
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(15, 35, 66, .06);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .strength-card:nth-child(2) { border-top-color: var(--gold); }
+    .strength-card:nth-child(3) { border-top-color: var(--navy); }
+    .strength-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(15, 35, 66, .12);
+    }
+    .strength-num {
+      position: absolute;
+      top: 16px;
+      right: 22px;
+      font-size: 2.3rem;
+      font-weight: 900;
+      font-style: italic;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      color: #EDF2F9;
+      user-select: none;
+    }
+    .strength-icon {
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      margin-bottom: 20px;
+      border-radius: 18px;
+      background: #FDECEC;
+      color: var(--red);
+    }
+    .strength-icon .icon { width: 30px; height: 30px; }
+    .strength-card:nth-child(2) .strength-icon { background: #FFF5D1; color: var(--gold-dark); }
+    .strength-card:nth-child(3) .strength-icon { background: #E9EFF9; color: var(--navy); }
+
+    .strength-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      line-height: 1.42;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+    .strength-card p {
+      font-size: .95rem;
+      line-height: 1.72;
+      color: var(--muted);
+    }
+
+    /* =========================================================
+       7. 안전 셔틀 (네이비 밴드)
+       ========================================================= */
+    .shuttle {
+      overflow: hidden;
+      background: var(--navy);
+      color: #fff;
+    }
+    .shuttle::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(620px 320px at 86% 8%, rgba(245, 183, 0, .20), transparent 70%),
+        radial-gradient(520px 340px at 4% 96%, rgba(217, 38, 46, .30), transparent 70%);
+      pointer-events: none;
+    }
+    .shuttle::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(115deg, rgba(255, 255, 255, .035) 0 2px, transparent 2px 28px);
+      pointer-events: none;
+    }
+    .shuttle .container { position: relative; z-index: 1; }
+
+    .shuttle-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .shuttle h2 {
+      font-size: clamp(1.7rem, 3vw, 2.45rem);
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+    .shuttle .lead {
+      margin-top: 16px;
+      font-size: 1.02rem;
+      line-height: 1.78;
+      color: rgba(255, 255, 255, .82);
+    }
+    .check-list { display: grid; gap: 10px; margin-top: 22px; }
+    .check-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .98rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .check-list .icon { width: 22px; height: 22px; color: var(--gold); }
+    .shuttle .btn { margin-top: 28px; }
+
+    .shuttle-visual {
+      position: relative;
+      padding: 36px 26px 30px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 26px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, .13), rgba(255, 255, 255, .04));
+      box-shadow: 0 26px 54px rgba(0, 0, 0, .28);
+      text-align: center;
+    }
+    .shuttle-ring {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 172px;
+      height: 172px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, #FFE082, var(--gold) 72%);
+      color: var(--navy);
+      box-shadow: 0 0 0 10px rgba(245, 183, 0, .16), 0 16px 32px rgba(0, 0, 0, .26);
+    }
+    .shuttle-ring .icon { width: 46px; height: 46px; margin-bottom: 4px; stroke-width: 1.9; }
+    .shuttle-ring strong { font-size: 1.45rem; font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; }
+    .shuttle-ring span { font-size: .84rem; font-weight: 800; margin-top: 2px; }
+
+    .shuttle-tags { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
+    .shuttle-tags li {
+      padding: 7px 18px;
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .10);
+      font-size: .88rem;
+      font-weight: 700;
+    }
+    .shuttle-visual p { font-size: .86rem; color: rgba(255, 255, 255, .72); line-height: 1.6; }
+
+    /* =========================================================
+       8. 종목 안내 (4카드)
+       ========================================================= */
+    .programs { background: var(--slate); }
+
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .program-card {
+      --accent: var(--red);
+      --accent-soft: #FDECEC;
+      --accent-ink: var(--red-dark);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 30px 22px 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(15, 35, 66, .05);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .program-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: var(--accent);
+    }
+    .program-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(15, 35, 66, .12);
+    }
+    .program-icon {
+      display: grid;
+      place-items: center;
+      width: 62px;
+      height: 62px;
+      margin-bottom: 18px;
+      border-radius: 18px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+    .program-icon .icon { width: 32px; height: 32px; }
+    .program-en {
+      font-size: .71rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      color: var(--accent-ink);
+      text-transform: uppercase;
+    }
+    .program-card h3 {
+      margin: 4px 0 10px;
+      font-size: 1.28rem;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+    }
+    .program-card p {
+      flex: 1;
+      font-size: .93rem;
+      line-height: 1.72;
+      color: var(--muted);
+    }
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      font-size: .9rem;
+      font-weight: 800;
+      color: var(--red);
+      width: fit-content;
+    }
+    .card-link .icon { width: 16px; height: 16px; transition: transform .2s ease; }
+    .card-link:hover .icon { transform: translateX(3px); }
+
+    .program-card--tkd    { --accent: #D9262E; --accent-soft: #FDECEC; --accent-ink: #B71C24; }
+    .program-card--futsal { --accent: #1E8E5A; --accent-soft: #E3F5EC; --accent-ink: #146B44; }
+    .program-card--baseball { --accent: #F5B700; --accent-soft: #FFF5D1; --accent-ink: #8A6808; }
+    .program-card--kids   { --accent: #F0782F; --accent-soft: #FFF0E6; --accent-ink: #B4531A; }
+
+    /* =========================================================
+       9. 하이달 삼총사
+       ========================================================= */
+    .mascots { background: linear-gradient(180deg, #FFFFFF 0%, #EEF6FF 100%); }
+
+    .mascot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+    .mascot-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid #DBE8F7;
+      border-radius: 24px;
+      background: #fff;
+      box-shadow: 0 14px 34px rgba(15, 35, 66, .09);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .mascot-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px rgba(15, 35, 66, .14); }
+    .mascot-card picture { overflow: hidden; background: #F4FAFF; aspect-ratio: 1 / 1; }
+    .mascot-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .mascot-card:hover img { transform: scale(1.035); }
+    .mascot-side img { object-position: 50% 40%; }
+    .mascot-side--homerun img { object-position: 50% 42%; }
+    .mascot-card figcaption {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 86px;
+      padding: 14px 20px 16px;
+      border-top: 1px solid #E6EFF9;
+      background: #fff;
+    }
+    .mascot-card figcaption strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 1.06rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+    .mascot-card figcaption span {
+      display: block;
+      font-size: .86rem;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .mascot-more {
+      display: flex;
+      justify-content: center;
+      margin-top: 28px;
+    }
+
+    /* =========================================================
+       10. 겨울방학 하이라이트
+       ========================================================= */
+    .winter {
+      overflow: hidden;
+      background: linear-gradient(135deg, #E8F3FF 0%, #F6FBFF 55%, #FFF8E3 100%);
+    }
+    .winter-grid {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .winter-media { position: relative; max-width: 470px; width: 100%; margin-inline: auto; }
+    .winter-media::before {
+      content: "";
+      position: absolute;
+      right: -16px;
+      bottom: -16px;
+      width: 130px;
+      height: 130px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, var(--gold), #FFE082);
+      z-index: 0;
+    }
+    .winter-media picture {
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      border: 6px solid #fff;
+      border-radius: 28px;
+      background: #fff;
+      box-shadow: var(--shadow-lg);
+    }
+    .winter-media img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+
+    .winter-copy .section-title { text-align: left; }
+    .winter-copy .lead {
+      margin-top: 16px;
+      font-size: 1.02rem;
+      line-height: 1.78;
+      color: #38496A;
+    }
+    .winter-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .winter-chips li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border: 1px solid #CFE3F7;
+      border-radius: 999px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(15, 35, 66, .06);
+      font-size: .9rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .winter-chips .icon { width: 18px; height: 18px; color: #1F6BB0; }
+
+    .winter-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-top: 22px;
+      padding: 18px 20px;
+      border: 1px solid #F1DFA6;
+      border-left: 5px solid var(--gold);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 6px 18px rgba(15, 35, 66, .05);
+    }
+    .winter-note .icon { width: 22px; height: 22px; margin-top: 2px; color: var(--gold-dark); }
+    .winter-note strong { display: block; margin-bottom: 2px; font-size: .9rem; font-weight: 800; color: var(--navy); }
+    .winter-note p { font-size: .92rem; line-height: 1.66; color: #3C4D6B; }
+
+    .winter-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+    /* =========================================================
+       11. 자주 묻는 질문
+       ========================================================= */
+    .faq { background: #fff; }
+    .faq-list { display: grid; gap: 12px; max-width: 840px; margin: 0 auto; }
+    .faq-item {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--slate);
+      transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+    }
+    .faq-item[open] {
+      border-color: #CFDCEE;
+      background: #fff;
+      box-shadow: 0 10px 26px rgba(15, 35, 66, .08);
+    }
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 20px;
+      font-size: 1rem;
+      font-weight: 800;
+      line-height: 1.5;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-badge {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: var(--red);
+      color: #fff;
+      font-size: .95rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+    .faq-chevron { width: 20px; height: 20px; margin-left: auto; color: var(--muted); transition: transform .2s ease; }
+    .faq-item[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-a { padding: 0 20px 20px 60px; font-size: .95rem; line-height: 1.78; color: var(--muted); }
+
+    /* =========================================================
+       12. 오시는 길 · 상담
+       ========================================================= */
+    .location { background: var(--slate); }
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    .info-card {
+      padding: 30px 28px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: #fff;
+      box-shadow: 0 10px 28px rgba(15, 35, 66, .06);
+    }
+    .info-list { display: grid; gap: 20px; }
+    .info-row { display: flex; align-items: flex-start; gap: 14px; }
+    .info-ico {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: #EEF3FA;
+      color: var(--navy);
+    }
+    .info-ico .icon { width: 22px; height: 22px; }
+    .info-label {
+      display: block;
+      margin-bottom: 2px;
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      color: var(--muted);
+    }
+    .info-value {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.6;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .info-value .sub {
+      display: block;
+      margin-top: 2px;
+      font-size: .88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .tel-link { color: var(--red); font-size: 1.22rem; font-weight: 900; letter-spacing: .01em; }
+    .tel-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    .contact-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .contact-btns .btn { padding: 12px 18px; font-size: .92rem; }
+
+    .location-visual {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      padding: 34px 30px;
+      border-radius: 24px;
+      background: linear-gradient(150deg, var(--navy) 0%, #19386A 55%, var(--navy) 100%);
+      box-shadow: 0 18px 40px rgba(15, 35, 66, .22);
+      color: #fff;
+    }
+    .location-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .05) 1px, transparent 1px);
+      background-size: 34px 34px;
+      pointer-events: none;
+    }
+    .location-visual::after {
+      content: "";
+      position: absolute;
+      top: -70px;
+      right: -70px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 183, 0, .32), transparent 68%);
+      pointer-events: none;
+    }
+    .lv-pin {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 72px;
+      margin-bottom: 22px;
+      border-radius: 22px;
+      background: var(--red);
+      box-shadow: 0 12px 26px rgba(217, 38, 46, .35);
+    }
+    .lv-pin .icon { width: 38px; height: 38px; color: #fff; }
+    .lv-kicker {
+      position: relative;
+      z-index: 1;
+      margin-bottom: 6px;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      color: var(--gold);
+    }
+    .location-visual strong {
+      position: relative;
+      z-index: 1;
+      font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: #fff;
+    }
+    .lv-addr {
+      position: relative;
+      z-index: 1;
+      margin-top: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, .86);
+    }
+    .lv-tip {
+      position: relative;
+      z-index: 1;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px dashed rgba(255, 255, 255, .25);
+      font-size: .9rem;
+      line-height: 1.66;
+      color: rgba(255, 255, 255, .78);
+    }
+    .lv-tip b { color: #fff; font-weight: 800; }
+
+    /* =========================================================
+       13. 푸터
+       ========================================================= */
+    .site-footer {
+      padding: 56px 0 28px;
+      background: var(--navy-900);
+      color: rgba(255, 255, 255, .78);
+      font-size: .92rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr .7fr;
+      gap: 36px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255, 255, 255, .12);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .footer-brand .brand-text strong { color: #fff; }
+    .footer-brand .brand-text small { color: var(--gold); }
+    .footer-desc { max-width: 370px; line-height: 1.78; color: rgba(255, 255, 255, .7); }
+    .footer-title {
+      margin-bottom: 14px;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      color: var(--gold);
+    }
+    .footer-list { display: grid; gap: 9px; line-height: 1.62; }
+    .footer-list a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-list .icon { width: 15px; height: 15px; margin-right: 4px; vertical-align: -0.15em; }
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 22px;
+      font-size: .82rem;
+      color: rgba(255, 255, 255, .55);
+    }
+
+    /* =========================================================
+       14. 모바일 하단 고정 CTA
+       ========================================================= */
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 120;
+      gap: 10px;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--line);
+      background: rgba(255, 255, 255, .95);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 -8px 24px rgba(15, 35, 66, .10);
+    }
+    .mobile-cta .btn { flex: 1; padding: 14px 10px; border-radius: 16px; font-size: .98rem; }
+
+    /* =========================================================
+       15. 스크롤 등장 효과 (JS가 있을 때만 적용)
+       ========================================================= */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .6s ease, transform .6s cubic-bezier(.22, .8, .36, 1);
+      transition-delay: var(--d, 0s);
+    }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* =========================================================
+       16. 반응형
+       ========================================================= */
+    @media (max-width: 1100px) {
+      .main-nav a { padding: 9px 11px; font-size: .9rem; }
+      .header-inner { gap: 8px; }
+    }
+
+    @media (max-width: 1024px) {
+      .program-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 900px) {
+      html { scroll-padding-top: 76px; }
+      .section { padding: 66px 0; }
+      .section-head { margin-bottom: 32px; }
+
+      .header-inner { height: 62px; gap: 8px; }
+      .nav-toggle { display: grid; }
+
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: grid;
+        gap: 2px;
+        padding: 10px 16px 16px;
+        border-bottom: 1px solid var(--line);
+        background: #fff;
+        box-shadow: 0 18px 30px rgba(15, 35, 66, .12);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+      }
+      .site-header.nav-open .main-nav { opacity: 1; visibility: visible; transform: none; }
+      .main-nav a { padding: 13px 16px; border-radius: 12px; font-size: 1rem; }
+
+      .hero { padding: 28px 0 50px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+      .hero-media { max-width: 640px; }
+
+      .strength-grid { gap: 16px; }
+      .shuttle-grid { grid-template-columns: 1fr; gap: 34px; }
+      .shuttle-visual { max-width: 420px; margin-inline: auto; width: 100%; }
+
+      .mascot-grid { grid-template-columns: 1fr 1fr; }
+      .mascot-trio { grid-column: 1 / -1; }
+
+      .winter-grid { grid-template-columns: 1fr; gap: 36px; }
+      .winter-media { max-width: 440px; }
+      .winter-copy .section-title, .winter-copy .lead { text-align: left; }
+
+      .location-grid { grid-template-columns: 1fr; }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+      .footer-grid > :first-child { grid-column: 1 / -1; }
+
+      .mobile-cta { display: flex; }
+      body { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+    }
+
+    @media (max-width: 720px) {
+      .strength-grid { grid-template-columns: 1fr; }
+      .strength-card { padding: 28px 22px 24px; }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding-inline: 16px; }
+      .header-inner { height: 60px; gap: 6px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 36px; height: 36px; }
+      .brand-text strong { font-size: .95rem; letter-spacing: -0.03em; }
+      .brand-text small { display: none; }
+      .header-cta { padding: 9px 14px; font-size: .86rem; gap: 5px; }
+      .nav-toggle { width: 40px; height: 40px; }
+      .btn-extra { display: none; }
+
+      .section { padding: 54px 0; }
+      .section-lead { font-size: .96rem; }
+      .eyebrow { font-size: .78rem; padding: 6px 12px; }
+
+      .hero { padding: 22px 0 44px; }
+      .hero h1 { font-size: clamp(1.62rem, 7.6vw, 2.1rem); line-height: 1.3; }
+      .hero-sub { font-size: .98rem; }
+      .trust-badges { gap: 8px; margin-top: 18px; }
+      .trust-badges li { font-size: .82rem; padding: 8px 12px; gap: 6px; }
+      .trust-badges .icon { width: 16px; height: 16px; }
+      .hero-cta { flex-direction: column; margin-top: 22px; }
+      .hero-cta .btn { width: 100%; }
+      .hero-media::before { top: 12px; left: 12px; right: -9px; bottom: -9px; border-radius: 22px; }
+      .hero-media picture { border-width: 4px; border-radius: 20px; }
+
+      .program-grid { grid-template-columns: 1fr; gap: 16px; }
+      .program-card { padding: 26px 20px 20px; }
+
+      .winter-cta { flex-direction: column; }
+      .winter-cta .btn { width: 100%; }
+      .winter-media::before { right: -8px; bottom: -8px; width: 96px; height: 96px; border-radius: 22px; }
+
+      .faq-item summary { padding: 16px; font-size: .96rem; gap: 10px; }
+      .faq-a { padding: 0 16px 18px 16px; font-size: .92rem; }
+
+      .info-card { padding: 24px 20px; border-radius: 20px; }
+      .location-visual { padding: 28px 22px; border-radius: 20px; }
+      .contact-btns { gap: 8px; }
+      .contact-btns .btn { flex: 1 1 calc(50% - 8px); padding: 12px 10px; font-size: .88rem; }
+      .contact-btns .btn--wide { flex-basis: 100%; }
+
+      .site-footer { padding: 44px 0 24px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+      .footer-bottom { flex-direction: column; }
+    }
+
+    @media (max-width: 480px) {
+      .mascot-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .mascot-card { border-radius: 20px; }
+      .mascot-card figcaption { min-height: 0; padding: 12px 14px 14px; }
+      .mascot-card figcaption strong { font-size: .96rem; }
+      .mascot-card figcaption span { font-size: .78rem; line-height: 1.5; }
+    }
+
+    @media (max-width: 360px) {
+      .brand-text strong { font-size: .88rem; }
+      .header-cta { padding: 8px 11px; font-size: .8rem; }
+      .mascot-grid { grid-template-columns: 1fr; }
+    }
+
+    /* =========================================================
+       17. 모션 최소화 설정 존중
+       ========================================================= */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- ===== SVG 아이콘 스프라이트 ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-belt" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="6" rx="2"/><path d="M12 8v6.3"/><path d="m12 14.3-3.2 5.2"/><path d="m12 14.3 3.2 5.2"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 8 3.2 2.3-1.2 3.7h-4l-1.2-3.7L12 8z"/><path d="M12 3v5"/><path d="m4.4 9.4 4.6 1"/><path d="m19.6 9.4-4.6 1"/><path d="m7.4 19 2.6-5"/><path d="m16.6 19-2.6-5"/></symbol>
+    <symbol id="i-baseball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.8 5.8c2.1 1.5 3.2 3.6 3.2 6.2s-1.1 4.7-3.2 6.2"/><path d="M18.2 5.8c-2.1 1.5-3.2 3.6-3.2 6.2s1.1 4.7 3.2 6.2"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.4 2 3.5 2 3.5-2 3.5-2"/><path d="M9 9.5h.01"/><path d="M15 9.5h.01"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="m18 6-12 12"/></symbol>
+  </svg>
+
+  <!-- =========================================================
+       헤더
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="진접 하이스포츠센터 — 맨 위로">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <path d="M24 2.5 43 9v12.5c0 10.6-7.8 19-19 24-11.2-5-19-13.4-19-24V9l19-6.5z" fill="#0F2342"/>
+            <path d="M24 6.8 39 11.9v9.4c0 8.2-6 14.9-15 19.2V6.8z" fill="#D9262E"/>
+            <text x="24" y="30.5" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="15" font-weight="900" font-style="italic" fill="#fff">HI</text>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>진접 하이스포츠센터</strong>
+          <small>하이유소년스포츠센터</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#programs">종목 안내</a>
+        <a href="#shuttle">안전 셔틀</a>
+        <a href="#winter">겨울방학</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm header-cta" href="tel:031-559-1133">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================================================
+         히어로
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>남양주 진접 유소년 스포츠 전문</p>
+            <h1 id="hero-title">한곳에서 배우고, <span class="nowrap">안전하게 귀가하는</span><br><span class="hero-brand">진접 하이스포츠센터</span></h1>
+            <p class="hero-sub">태권도 · 풋살(축구) · 야구 · <span class="nowrap">유아(학교)체육</span> | <span class="nowrap">유치·초·중·고</span></p>
+
+            <ul class="trust-badges" aria-label="센터 주요 특징">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bus"/></svg>매회 동승자 탑승 보장</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>쾌적한 실내 수업</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>주곡초등학교 뒷편</li>
+            </ul>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="tel:031-559-1133"><span aria-hidden="true">📞</span> 031-559-1133 전화 상담</a>
+              <a class="btn btn-outline" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+            </div>
+
+            <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>평일 13:00 ~ 21:00 · 전화 상담 환영</p>
+          </div>
+
+          <figure class="hero-media">
+            <picture>
+              <source srcset="images/hero-banner.webp" type="image/webp">
+              <img src="images/hero-banner.png" width="1344" height="756" alt="진접 하이스포츠센터 타이틀 배너 — HI SPORTS CENTER 실내 체육관 배경, 태권도·풋살·야구·유아체육 | 유치·초·중·고 종합스포츠센터, 031-559-1133, 매회 동승자 탑승 보장, 주곡초등학교 뒷편(남양주 진접읍 주곡로 129)" fetchpriority="high" decoding="async">
+            </picture>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         핵심 강점 3카드
+         ========================================================= -->
+    <section class="section strengths" id="strengths" aria-labelledby="strengths-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">WHY HI SPORTS</p>
+          <h2 class="section-title" id="strengths-title">진접 학부모님이 선택하는<br>세 가지 이유</h2>
+          <p class="section-lead">날씨와 미세먼지, 여러 학원을 오가는 번거로움, 아이의 등·하원 걱정까지. 진접 하이스포츠센터가 한 번에 덜어 드립니다.</p>
+        </div>
+
+        <div class="strength-grid">
+          <article class="strength-card reveal" style="--d:.05s">
+            <span class="strength-num" aria-hidden="true">01</span>
+            <div class="strength-icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></div>
+            <h3>날씨·미세먼지 걱정 없는<br>실내 수업</h3>
+            <p>한파와 눈, 미세먼지가 심한 날에도 수업 취소 걱정 없이 꾸준히 움직일 수 있습니다. 사계절 내내 기초 체력과 생활 리듬을 자연스럽게 잡아 주는 것이 가장 큰 장점입니다.</p>
+          </article>
+
+          <article class="strength-card reveal" style="--d:.12s">
+            <span class="strength-num" aria-hidden="true">02</span>
+            <div class="strength-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div>
+            <h3>태권도·풋살·야구·유아체육<br>한곳에</h3>
+            <p>아이에게 어떤 운동이 맞을지 아직 고민 중이어도 괜찮습니다. 성장기 연령에 맞춰 네 가지 종목을 한 곳에서 경험하며, 아이에게 딱 맞는 운동을 찾을 수 있습니다.</p>
+          </article>
+
+          <article class="strength-card reveal" style="--d:.19s">
+            <span class="strength-num" aria-hidden="true">03</span>
+            <div class="strength-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            <h3>매회 동승자 탑승 보장<br>안전 등·하원</h3>
+            <p>차량 운행 시 매회 동승자가 함께 탑승해 아이들의 안전한 등·하원을 책임집니다. 맞벌이 가정과 어린 유치부·초등 저학년 학부모님이 가장 안심하는 부분입니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         안전 셔틀
+         ========================================================= -->
+    <section class="section shuttle" id="shuttle" aria-labelledby="shuttle-title">
+      <div class="container">
+        <div class="shuttle-grid">
+          <div class="shuttle-copy reveal">
+            <p class="eyebrow eyebrow--gold">SAFE SHUTTLE · 안전 셔틀</p>
+            <h2 id="shuttle-title">매회 동승자 탑승 보장,<br>안전한 등·하원</h2>
+            <p class="lead">맞벌이 가정과 어린 유치부·초등 저학년 학부모님이 가장 중요하게 보시는 부분은 바로 이동 안전입니다. 하이스포츠센터는 차량 운행 시 매회 동승자가 함께 탑승해 아이들의 안전한 등·하원을 책임집니다.</p>
+
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>매회 동승자 탑승 보장</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>운행 노선·시간표는 전화 상담으로 안내</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>주곡초등학교 뒷편, 진접읍 주곡로 129</li>
+            </ul>
+
+            <a class="btn btn-accent" href="tel:031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>셔틀 상담 031-559-1133</a>
+          </div>
+
+          <aside class="shuttle-visual reveal" style="--d:.12s" aria-label="안전 셔틀 안내">
+            <div class="shuttle-ring">
+              <svg class="icon" aria-hidden="true"><use href="#i-bus"/></svg>
+              <strong>매회</strong>
+              <span>동승자 탑승 보장</span>
+            </div>
+            <ul class="shuttle-tags">
+              <li>등원</li>
+              <li>수업</li>
+              <li>하원</li>
+            </ul>
+            <p>운행 노선과 시간표는 전화 상담으로<br>확인해 주세요.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         종목 안내
+         ========================================================= -->
+    <section class="section programs" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">PROGRAMS · 종목 안내</p>
+          <h2 class="section-title" id="programs-title">유치·초·중·고,<br>네 가지 종목을 한곳에서</h2>
+          <p class="section-lead">태권도 · 풋살(축구) · 야구 · 유아(학교)체육. 아이의 성장 단계에 맞는 운동을 한 곳에서 경험해 보세요.</p>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card program-card--tkd reveal" style="--d:.04s">
+            <div class="program-icon"><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg></div>
+            <span class="program-en">Taekwondo</span>
+            <h3>태권도</h3>
+            <p>바른 자세와 예절, 기초 체력을 함께 키우는 태권도. 성장기 아이의 몸과 마음을 단단하게 만들어 줍니다.</p>
+            <a class="card-link" href="tel:031-559-1133" aria-label="태권도 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="program-card program-card--futsal reveal" style="--d:.09s">
+            <div class="program-icon"><svg class="icon" aria-hidden="true"><use href="#i-ball"/></svg></div>
+            <span class="program-en">Futsal · Soccer</span>
+            <h3>풋살(축구)</h3>
+            <p>날씨와 미세먼지 걱정 없이 실내에서 즐기는 풋살(축구). 공 다루기 기본기와 팀워크를 함께 길러 줍니다.</p>
+            <a class="card-link" href="tel:031-559-1133" aria-label="풋살 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="program-card program-card--baseball reveal" style="--d:.14s">
+            <div class="program-icon"><svg class="icon" aria-hidden="true"><use href="#i-baseball"/></svg></div>
+            <span class="program-en">Baseball</span>
+            <h3>야구</h3>
+            <p>배팅과 수비의 기본기부터 팀 플레이까지, 아이가 야구의 재미를 온몸으로 느끼는 시간입니다.</p>
+            <a class="card-link" href="tel:031-559-1133" aria-label="야구 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="program-card program-card--kids reveal" style="--d:.19s">
+            <div class="program-icon"><svg class="icon" aria-hidden="true"><use href="#i-smile"/></svg></div>
+            <span class="program-en">Kids &amp; School P.E.</span>
+            <h3>유아·학교체육</h3>
+            <p>유치부·초등 저학년 눈높이에 맞춘 체육 활동. 어릴 때부터 운동이 즐거운 습관이 되도록 이끌어 줍니다.</p>
+            <a class="card-link" href="tel:031-559-1133" aria-label="유아·학교체육 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+
+        <p class="section-note reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+          <span>대상은 유치부·초등·중·고등입니다. 정확한 반 편성·시간표·수강료는 전화 상담(031-559-1133) 또는 네이버 블로그 최신 공지에서 확인해 주세요.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         하이달 삼총사
+         ========================================================= -->
+    <section class="section mascots" id="mascots" aria-labelledby="mascots-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--sky">HI CHARACTER · 하이달</p>
+          <h2 class="section-title" id="mascots-title">하이달 삼총사</h2>
+          <p class="section-lead">태권도·풋살·야구를 좋아하는 수달 친구들, 진접 하이스포츠센터의 공식 마스코트 하이달 삼총사입니다.</p>
+        </div>
+
+        <div class="mascot-grid">
+          <figure class="mascot-card mascot-trio reveal">
+            <picture>
+              <source srcset="images/haidal-trio.webp" type="image/webp">
+              <img src="images/haidal-trio.png" width="1024" height="1024" loading="lazy" decoding="async" alt="하이달 삼총사 — 태권도복·축구복·야구복을 입은 수달 마스코트 세 마리, 진접 하이스포츠센터">
+            </picture>
+            <figcaption>
+              <strong>하이달 삼총사</strong>
+              <span>태권도·풋살·야구를 책임지는 진접 하이스포츠센터의 수달 친구들</span>
+            </figcaption>
+          </figure>
+
+          <figure class="mascot-card mascot-side reveal" style="--d:.08s">
+            <picture>
+              <source srcset="images/haidal-main.webp" type="image/webp">
+              <img src="images/haidal-main.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="손을 흔들며 반갑게 인사하는 진접 하이스포츠센터 마스코트 하이달">
+            </picture>
+            <figcaption>
+              <strong>하이달</strong>
+              <span>반갑게 인사하는 센터의 마스코트</span>
+            </figcaption>
+          </figure>
+
+          <figure class="mascot-card mascot-side mascot-side--homerun reveal" style="--d:.14s">
+            <picture>
+              <source srcset="images/homerundal.webp" type="image/webp">
+              <img src="images/homerundal.jpg" width="1054" height="1492" loading="lazy" decoding="async" alt="야구 배트를 치켜들고 타격 준비를 하는 홈런달 — 진접 하이스포츠센터 야구 마스코트">
+            </picture>
+            <figcaption>
+              <strong>홈런달</strong>
+              <span>타격 준비 완료! 야구 담당 친구</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="mascot-more reveal">
+          <a class="btn btn-outline" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">하이달 소식은 네이버 블로그에서 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         겨울방학 하이라이트
+         ========================================================= -->
+    <section class="section winter" id="winter" aria-labelledby="winter-title">
+      <div class="container">
+        <div class="winter-grid">
+          <div class="winter-media reveal">
+            <picture>
+              <source srcset="images/winter-special.webp" type="image/webp">
+              <img src="images/winter-special.png" width="1024" height="1024" loading="lazy" decoding="async" alt="겨울방학 운동, 어디서 시킬까? — 따뜻한 실내·전 종목 한곳에·동승자 탑승을 소개하는 진접 하이스포츠센터 겨울방학 이미지">
+            </picture>
+          </div>
+
+          <div class="winter-copy reveal" style="--d:.1s">
+            <p class="eyebrow eyebrow--sky">WINTER · 겨울방학</p>
+            <h2 class="section-title" id="winter-title">겨울방학 운동,<br>어디서 시킬까요?</h2>
+            <p class="lead">한파와 미세먼지로 야외 활동이 어려운 겨울방학. 진접 하이스포츠센터에서는 따뜻한 실내에서 태권도·풋살·야구·유아체육을 한곳에서 경험하고, 등·하원은 매회 동승자 탑승으로 안전하게 챙깁니다.</p>
+
+            <ul class="winter-chips" aria-label="겨울방학 핵심 포인트">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>따뜻한 실내</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>전 종목 한곳에</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-bus"/></svg>동승자 탑승</li>
+            </ul>
+
+            <div class="winter-note" role="note">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+              <div>
+                <strong>겨울방학 특강 안내</strong>
+                <p>겨울방학 특강의 운영 기간·시간표·수강료는 네이버 블로그 최신 공지와 전화 상담으로 확인해 주세요. 확정된 일정은 네이버 블로그 공지에 안내됩니다.</p>
+              </div>
+            </div>
+
+            <div class="winter-cta">
+              <a class="btn btn-primary" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 최신 공지 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-ghost" href="tel:031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담 031-559-1133</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         자주 묻는 질문
+         ========================================================= -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ · 자주 묻는 질문</p>
+          <h2 class="section-title" id="faq-title">궁금한 점을 먼저 확인해 보세요</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary><span class="faq-badge" aria-hidden="true">Q</span>수강료와 시간표는 어떻게 확인하나요?<svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p class="faq-a">정확한 수강료·시간표·반 편성은 전화 상담(031-559-1133) 또는 네이버 블로그 최신 공지에서 안내받으실 수 있습니다.</p>
+          </details>
+
+          <details class="faq-item reveal" style="--d:.05s">
+            <summary><span class="faq-badge" aria-hidden="true">Q</span>셔틀은 어떻게 운행되나요?<svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p class="faq-a">차량 운행 시 매회 동승자가 함께 탑승해 아이들의 안전한 등·하원을 책임집니다. 운행 노선과 시간은 전화 상담으로 확인해 주세요.</p>
+          </details>
+
+          <details class="faq-item reveal" style="--d:.1s">
+            <summary><span class="faq-badge" aria-hidden="true">Q</span>어떤 연령대가 수업을 들을 수 있나요?<svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p class="faq-a">유치부·초등·중·고등 학생을 대상으로 태권도·풋살(축구)·야구·유아(학교)체육을 운영합니다.</p>
+          </details>
+
+          <details class="faq-item reveal" style="--d:.15s">
+            <summary><span class="faq-badge" aria-hidden="true">Q</span>센터 위치와 운영 시간을 알려 주세요.<svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p class="faq-a">경기도 남양주시 진접읍 주곡로 129(주곡초등학교 뒷편)에 있으며, 평일 13:00~21:00 운영합니다. 토·일·공휴일 운영 여부는 전화 상담으로 확인해 주세요.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         오시는 길 · 상담 문의
+         ========================================================= -->
+    <section class="section location" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">VISIT US · 오시는 길</p>
+          <h2 class="section-title" id="location-title">오시는 길 · 상담 문의</h2>
+          <p class="section-lead">주곡초등학교 뒷편, 경기도 남양주시 진접읍 주곡로 129. 편하게 전화 주시면 아이에게 맞는 반을 함께 찾아 드립니다.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-card reveal">
+            <ul class="info-list">
+              <li class="info-row">
+                <div class="info-ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+                <div class="info-body">
+                  <span class="info-label">주소</span>
+                  <p class="info-value">경기도 남양주시 진접읍 주곡로 129
+                    <span class="sub">주곡초등학교 뒷편 · 우편번호 12051</span>
+                  </p>
+                </div>
+              </li>
+
+              <li class="info-row">
+                <div class="info-ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+                <div class="info-body">
+                  <span class="info-label">전화 상담</span>
+                  <p class="info-value"><a class="tel-link" href="tel:031-559-1133">031-559-1133</a></p>
+                </div>
+              </li>
+
+              <li class="info-row">
+                <div class="info-ico"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></div>
+                <div class="info-body">
+                  <span class="info-label">운영 시간</span>
+                  <p class="info-value">평일 13:00 ~ 21:00
+                    <span class="sub">토·일·공휴일 운영 여부는 전화 상담으로 확인해 주세요.</span>
+                  </p>
+                </div>
+              </li>
+
+              <li class="info-row">
+                <div class="info-ico"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></div>
+                <div class="info-body">
+                  <span class="info-label">운영 종목 · 대상</span>
+                  <p class="info-value">태권도 · 풋살(축구) · 야구 · 유아(학교)체육
+                    <span class="sub">유치부 · 초등 · 중 · 고등</span>
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-btns">
+              <a class="btn btn-primary btn--wide" href="tel:031-559-1133"><span aria-hidden="true">📞</span> 전화 걸기 031-559-1133</a>
+              <a class="btn btn-kakao" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">카카오맵<span class="btn-extra">에서 찾기</span> <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-naver" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">네이버지도<span class="btn-extra">에서 찾기</span> <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">구글 지도에서 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-ghost" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-ghost btn--wide" href="https://kscf123.imweb.me" target="_blank" rel="noopener noreferrer">비영리민간단체 하이스포츠클럽 (kscf123.imweb.me) <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+            </div>
+          </div>
+
+          <aside class="location-visual reveal" style="--d:.1s" aria-label="위치 안내">
+            <div class="lv-pin"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+            <p class="lv-kicker">LOCATION</p>
+            <strong>주곡초등학교 뒷편</strong>
+            <p class="lv-addr">경기도 남양주시 진접읍 주곡로 129<br>(우편번호 12051)</p>
+            <p class="lv-tip">지도 앱에서 주소 <b>‘남양주시 진접읍 주곡로 129’</b>를 검색하시면 주곡초등학교 뒷편 위치를 바로 확인하실 수 있습니다.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       푸터
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M24 2.5 43 9v12.5c0 10.6-7.8 19-19 24-11.2-5-19-13.4-19-24V9l19-6.5z" fill="#1B3A6B"/>
+                <path d="M24 6.8 39 11.9v9.4c0 8.2-6 14.9-15 19.2V6.8z" fill="#D9262E"/>
+                <text x="24" y="30.5" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="15" font-weight="900" font-style="italic" fill="#fff">HI</text>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>진접 하이스포츠센터</strong>
+              <small>하이유소년스포츠센터</small>
+            </span>
+          </div>
+          <p class="footer-desc">한곳에서 배우고, 안전하게 귀가하는 진접 유소년 스포츠 전문 센터. 태권도·풋살(축구)·야구·유아(학교)체육 | 유치·초·중·고.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">센터 정보</h3>
+          <ul class="footer-list">
+            <li>경기도 남양주시 진접읍 주곡로 129 (주곡초등학교 뒷편)</li>
+            <li>TEL. <a href="tel:031-559-1133">031-559-1133</a></li>
+            <li>운영 시간 · 평일 13:00 ~ 21:00</li>
+            <li>종목 · 태권도 · 풋살(축구) · 야구 · 유아(학교)체육</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">바로가기</h3>
+          <ul class="footer-list">
+            <li><a href="#programs">종목 안내</a></li>
+            <li><a href="#shuttle">안전 셔틀</a></li>
+            <li><a href="#winter">겨울방학</a></li>
+            <li><a href="#location">오시는 길</a></li>
+            <li><a href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://kscf123.imweb.me" target="_blank" rel="noopener noreferrer">하이스포츠클럽 <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 진접 하이스포츠센터 (하이유소년스포츠센터). All rights reserved.</p>
+        <p>수강료·시간표 등 상세 정보는 전화 상담으로 안내해 드립니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       모바일 하단 고정 CTA
+       ========================================================= -->
+  <div class="mobile-cta" role="region" aria-label="빠른 상담">
+    <a class="btn btn-primary" href="tel:031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+    <a class="btn btn-accent" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-pen"/></svg>블로그 소식</a>
+  </div>
+
+  <!-- =========================================================
+       최소 스크립트: 모바일 메뉴 · 헤더 그림자 · 스크롤 스파이 · 등장 효과
+       ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      var header = document.querySelector('.site-header');
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+
+      /* 모바일 메뉴 열기/닫기 */
+      if (header && toggle && nav) {
+        var setMenu = function (open) {
+          header.classList.toggle('nav-open', open);
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+        };
+
+        toggle.addEventListener('click', function () {
+          setMenu(!header.classList.contains('nav-open'));
+        });
+
+        nav.addEventListener('click', function (e) {
+          if (e.target && e.target.closest && e.target.closest('a')) setMenu(false);
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && header.classList.contains('nav-open')) {
+            setMenu(false);
+            toggle.focus();
+          }
+        });
+
+        document.addEventListener('click', function (e) {
+          if (header.classList.contains('nav-open') && !header.contains(e.target)) setMenu(false);
+        });
+      }
+
+      /* 스크롤 시 헤더 그림자 */
+      var onScroll = function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
+      };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* 현재 보이는 섹션 메뉴 표시 (스크롤 스파이) */
+      var links = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+      var sections = links
+        .map(function (a) { return document.querySelector(a.getAttribute('href')); })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var link = links.filter(function (a) { return a.getAttribute('href') === '#' + entry.target.id; })[0];
+            if (!link) return;
+            if (entry.isIntersecting) {
+              links.forEach(function (a) { a.classList.remove('active'); });
+              link.classList.add('active');
+            } else if (link.classList.contains('active')) {
+              link.classList.remove('active');
+            }
+          });
+        }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+        sections.forEach(function (s) { spy.observe(s); });
+      }
+
+      /* 스크롤 등장 효과 (모션 최소화 설정 시 끔) */
+      var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var reveals = document.querySelectorAll('.reveal');
+
+      if (!reduceMotion && 'IntersectionObserver' in window && reveals.length) {
+        document.documentElement.classList.add('js');
+        var revealer = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(function (el) { revealer.observe(el); });
+      }
+    })();
+  </script>
+</body>
+</html>

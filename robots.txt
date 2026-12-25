@@ -1,0 +1,12 @@
+# ============================================================
+#  진접 하이스포츠센터 홍보 홈페이지 — robots.txt
+# ------------------------------------------------------------
+#  ※ 아래 Sitemap 주소의 https://example.com 은 자리표시자(placeholder)입니다.
+#     Vercel · GitHub Pages 등에 배포한 뒤, 실제 배포 주소로 바꿔 주세요.
+#     (예: https://hisports-promo-site.vercel.app/sitemap.xml)
+# ============================================================
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
