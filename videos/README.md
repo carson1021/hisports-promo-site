@@ -1,0 +1,10 @@
+# 홍보 영상 (웹 최적화본)
+
+| 파일 | 내용 | 규격 |
+|---|---|---|
+| `center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 | 1280×720 · H.264 High(yuv420p) · AAC 128kbps · 60.77초 · 약 6.7MB · +faststart |
+| `baseball-promo.mp4` | 초·중등 & 성인 야구 회원 모집 영상 | 1280×720 · H.264 High(yuv420p) · AAC 128kbps · 58.83초 · 약 6.5MB · +faststart |
+
+- 원본(1920×1080)은 `documents/hisports-promo-video/진접_하이스포츠센터_홍보영상_1분.mp4`, `documents/hisports-baseball-video/진접_하이스포츠센터_야구_홍보영상_1분.mp4` 에 그대로 보관되어 있습니다.
+- 포스터: `images/poster-center-promo.jpg`, `images/poster-baseball-promo.jpg` (각 1280×720)
+- `index.html` 의 `#videos` 섹션에서 `preload="metadata"` 로 바로 재생됩니다.
