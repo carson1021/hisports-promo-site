@@ -1,36 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   진접 하이스포츠센터 홍보 홈페이지 — sitemap.xml
-
-  ※ https://example.com 은 자리표시자(placeholder) 주소입니다.
-     Vercel · GitHub Pages 등에 배포한 뒤, 실제 배포 주소로 모두 바꿔 주세요.
+  운영 주소: https://hisports-promo-site.vercel.app
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
-    <loc>https://example.com/</loc>
+    <loc>https://hisports-promo-site.vercel.app/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://example.com/images/hero-banner.png</image:loc>
+      <image:loc>https://hisports-promo-site.vercel.app/images/hero-banner.png</image:loc>
       <image:title>진접 하이스포츠센터 — 태권도·풋살·야구·유아체육</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://example.com/images/haidal-trio.png</image:loc>
+      <image:loc>https://hisports-promo-site.vercel.app/images/haidal-trio.png</image:loc>
       <image:title>하이달 삼총사 — 진접 하이스포츠센터 마스코트</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://example.com/images/winter-special.png</image:loc>
+      <image:loc>https://hisports-promo-site.vercel.app/images/winter-special.png</image:loc>
       <image:title>겨울방학 운동, 어디서 시킬까? — 진접 하이스포츠센터</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://example.com/images/haidal-main.jpg</image:loc>
+      <image:loc>https://hisports-promo-site.vercel.app/images/haidal-main.jpg</image:loc>
       <image:title>하이달 — 진접 하이스포츠센터 마스코트</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://example.com/images/homerundal.jpg</image:loc>
+      <image:loc>https://hisports-promo-site.vercel.app/images/homerundal.jpg</image:loc>
       <image:title>홈런달의 타격 준비 — 진접 하이스포츠센터 야구 마스코트</image:title>
     </image:image>
   </url>
