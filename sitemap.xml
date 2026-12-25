@@ -31,6 +31,14 @@
       <image:loc>https://hisports-promo-site.vercel.app/images/homerundal.jpg</image:loc>
       <image:title>홈런달의 타격 준비 — 진접 하이스포츠센터 야구 마스코트</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/poster-center-promo.jpg</image:loc>
+      <image:title>진접 하이스포츠센터 1분 소개 영상 포스터 — 하이달 삼총사</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/poster-baseball-promo.jpg</image:loc>
+      <image:title>초·중등 &amp; 성인 야구 회원 모집 영상 포스터 — 사계절 내내 실내 야구</image:title>
+    </image:image>
   </url>
 
 </urlset>
