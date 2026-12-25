@@ -29,8 +29,14 @@
 | `images/winter-special.png` | 겨울방학 썸네일 (원본) + `winter-special.webp` |
 | `images/haidal-main.jpg` | 하이달 마스코트 (원본) + `haidal-main.webp` |
 | `images/homerundal.jpg` | 홈런달의 타격 준비 (원본) + `homerundal.webp` |
+| `images/logo-hi-navy.png` · `logo-hi-white.png` | 헤더용(네이비)·푸터용(화이트) HI 로고 + 파비콘(`favicon-hi.png`, `apple-touch-icon.png`) |
+| `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
+| `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중등 & 성인 야구 회원 모집) 포스터 — 1280×720 |
+| `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
+| `videos/baseball-promo.mp4` | 초·중등 & 성인 야구 회원 모집 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 58.83초 · 약 4.2MB |
 
 - 페이지는 `<picture>`로 **WebP를 먼저** 불러오고, 지원하지 않는 브라우저에서는 원본 PNG/JPG로 자동 대체됩니다.
+- 홍보 영상은 `#videos` 섹션에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video/`에 그대로 보관되어 있습니다.
 - 이미지 경로는 모두 상대 경로(`images/...`)라서 어떤 호스팅(Vercel·GitHub Pages·Netlify 등)에 올려도 그대로 동작합니다.
 
 ## 2. 배포 전에 꼭 할 일 — 자리표시자(placeholder) 주소 바꾸기
