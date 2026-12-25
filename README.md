@@ -3,6 +3,19 @@
 > 한곳에서 배우고, 안전하게 귀가하는 **진접 하이스포츠센터(하이유소년스포츠센터)** 홍보 전용 1페이지.
 > 외부 라이브러리·빌드 도구 없이 `index.html` 하나로 동작하는 정적 사이트입니다. (Google SEO·구조화 데이터·Open Graph 포함)
 
+## 0. 운영(배포) 정보 — 2026-12-26 배포 완료
+
+| 항목 | 주소 |
+|---|---|
+| **운영 주소 (Vercel Production)** | https://hisports-promo-site.vercel.app |
+| GitHub 저장소 (Public) | https://github.com/carson1021/hisports-promo-site |
+| Vercel 프로젝트 | carson1021 팀 / `hisports-promo-site` (GitHub `main` 브랜치에 푸시하면 자동 재배포) |
+| 사이트맵 | https://hisports-promo-site.vercel.app/sitemap.xml |
+| robots.txt | https://hisports-promo-site.vercel.app/robots.txt |
+
+- `index.html`·`robots.txt`·`sitemap.xml` 안의 자리표시자 주소는 모두 위 운영 주소로 **이미 교체 완료**입니다.
+- 아래 2~3번은 참고용(다른 곳에 새로 배포할 때의 절차)입니다.
+
 ## 1. 폴더 구성
 
 | 파일 | 설명 |
