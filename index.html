@@ -1338,6 +1338,59 @@
 
     .eyebrow--notice { background: #FFF3CC; color: #8A6808; }
 
+    /* 진행 중 할인 이벤트 배너 */
+    .notice-event {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 26px;
+      padding: 22px 26px;
+      border: 2px solid var(--gold);
+      border-radius: 22px;
+      background: linear-gradient(135deg, #D9262E 0%, #B71C24 62%, #8E141B 100%);
+      box-shadow: 0 16px 36px rgba(183, 28, 36, .26);
+      color: #fff;
+    }
+    .notice-event-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: .8rem;
+      font-weight: 900;
+      letter-spacing: .02em;
+      line-height: 1.4;
+    }
+    .notice-event-badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    .notice-event-title {
+      font-size: clamp(1.14rem, 2.3vw, 1.55rem);
+      font-weight: 900;
+      line-height: 1.38;
+      letter-spacing: -0.025em;
+    }
+    .notice-event-title .ne-num { color: var(--gold-light); }
+    .notice-event-sub {
+      font-size: .9rem;
+      line-height: 1.6;
+      color: #FFE9E9;
+    }
+    .notice-event-sub a {
+      color: #fff;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     .notice { background: linear-gradient(180deg, #FFF9E8 0%, #FFFDF8 55%, #FFFFFF 100%); }
     .notice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
     .notice-card {
@@ -1898,6 +1951,9 @@
       .notice-bar { gap: 8px; padding: 8px 12px; font-size: .82rem; }
       .notice-bar-dates { display: none; }
       .notice-bar-more { display: none; }
+      .notice-event { margin-bottom: 20px; padding: 18px 16px; border-radius: 18px; }
+      .notice-event-title { font-size: 1.08rem; }
+      .notice-event-sub { font-size: .86rem; }
       .notice-card { padding: 24px 20px 22px; }
       .notice-card-title { font-size: 1.18rem; }
       .notice-weeks { grid-template-columns: 1fr; }
@@ -2001,6 +2057,32 @@
       color: var(--navy);
     }
     .notice-modal-body { margin-top: 14px; }
+    .notice-modal-event {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding: 9px 12px;
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      background: linear-gradient(90deg, #D9262E 0%, #B71C24 100%);
+      color: #fff;
+      font-size: .85rem;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+    }
+    .notice-modal-event-tag {
+      flex: none;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: .68rem;
+      font-weight: 900;
+      white-space: nowrap;
+    }
+    .notice-modal-event strong { color: var(--gold-light); font-weight: 900; }
     .notice-modal-list { display: grid; gap: 9px; }
     .notice-modal-list li {
       padding: 12px 14px;
@@ -2183,6 +2265,12 @@
           <p class="eyebrow eyebrow--notice">NOTICE · 공지사항</p>
           <h2 class="section-title" id="notice-title">2027 겨울방학 특강<br>접수 안내</h2>
           <p class="section-lead">겨울방학 특강 접수가 시작되었습니다. 초등부는 7주 스포츠 프로그램, 유치부는 11일 프로그램으로 운영됩니다. 아래 내용은 하이스포츠센터 네이버 블로그 공지에서 확인한 내용입니다.</p>
+        </div>
+
+        <div class="notice-event reveal" role="note" aria-label="진행 중 할인 이벤트">
+          <span class="notice-event-badge">진행 중 이벤트</span>
+          <p class="notice-event-title">선착순 <span class="ne-num">20명</span> 첫 달 수강료 <span class="ne-num">10%</span> 할인 · 2명 동시등록 시 <span class="ne-num">20%</span> 할인</p>
+          <p class="notice-event-sub">적용 대상·세부 조건은 전화(<a href="tel:031-559-1133">031-559-1133</a>) 또는 문자(<a href="sms:010-2174-4142">010-2174-4142</a>)로 편하게 문의해 주세요.</p>
         </div>
 
         <div class="notice-grid">
@@ -2826,6 +2914,7 @@
         </div>
       </div>
       <div class="notice-modal-body">
+        <p class="notice-modal-event"><span class="notice-modal-event-tag">진행 중</span><span>선착순 20명 첫 달 <strong>10%</strong> · 2명 동시등록 <strong>20% 할인</strong></span></p>
         <ul class="notice-modal-list">
           <li>
             <p class="nm-head"><span class="nm-badge nm-badge--elementary">초등부 · 7주</span><strong class="nm-date">2027. 1. 4.(월) ~ 2. 26.(금)</strong></p>
