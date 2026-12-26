@@ -35,11 +35,13 @@
 | `images/og-share-1200x630.jpg` | 카카오톡·SNS 공유 전용 이미지 — 1200×630 JPG (`og:image`·`twitter:image`) |
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
 | `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중·고등 & 성인 야구 회원 모집 v2) 포스터 — 1280×720, v2 `frame_01_intro.png`에서 변환 |
+| `images/poster-care-promo.jpg` | 홍보 영상 3(등록회원 전용 무료 돌봄 안내) 포스터 — 1280×720 (`documents/hisports-care-video/slides/s2_care.png`에서 변환) |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
-| `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.6MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
+| `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.2MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
+| `videos/care-promo.mp4` | 등록회원 전용 무료 돌봄 안내 영상 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 57.20초 · 약 3.9MB (원본 1080p: `documents/hisports-care-video/`) |
 
 - 페이지는 `<picture>`로 **WebP를 먼저** 불러오고, 지원하지 않는 브라우저에서는 원본 PNG/JPG로 자동 대체됩니다.
-- 홍보 영상은 `#videos` 섹션에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video-v2/`에 그대로 보관되어 있습니다.
+- 홍보 영상은 `#videos` 섹션(데스크톱 3열 · 1023px 이하 2열 · 900px 이하 1열, 카드 높이 동일)에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video-v2/`, `documents/hisports-care-video/`에 그대로 보관되어 있습니다.
 - 이미지 경로는 모두 상대 경로(`images/...`)라서 어떤 호스팅(Vercel·GitHub Pages·Netlify 등)에 올려도 그대로 동작합니다.
 
 ## 2. 배포 전에 꼭 할 일 — 자리표시자(placeholder) 주소 바꾸기
@@ -119,7 +121,7 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 | 운영 시간 | 평일 13:00 ~ 21:00 |
 | 종목·대상 | 유아체육 · 줄넘기 · 태권도 · 풋살(축구) · 야구 / 유치·초·중·고 (유아체육·줄넘기 집중 강조) |
 | 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
-| 무료 돌봄 | 맞벌이 가정의 돌봄 걱정을 덜어 드리기 위한 무료 돌봄 운영 — 이용 대상·가능 시간·세부 안내는 전화(031-559-1133)·문자(010-2174-4142) 상담 (`#strengths` 04 카드) |
+| 무료 돌봄 | 맞벌이 가정의 돌봄 걱정을 덜어 드리기 위한 **하이스포츠센터 등록회원 전용 무료 돌봄** 운영 — 세부 시간·이용 방법은 전화(031-559-1133)·문자(010-2174-4142) 상담 (`#strengths` 04 카드 · `#videos` 3번째 영상) |
 | 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` |
 
 **의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·지도자(코치) 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 아직 확정 전인 할인 문구는 넣지 않았습니다.)
