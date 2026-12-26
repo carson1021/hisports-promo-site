@@ -3,9 +3,43 @@
 # ------------------------------------------------------------
 #  운영 주소: https://hisports-promo-site.vercel.app
 #  저장소: https://github.com/carson1021/hisports-promo-site
+#  AI·검색 크롤러용 요약 문서: https://hisports-promo-site.vercel.app/llms.txt
 # ============================================================
 
+# 모든 검색엔진 및 AI 크롤러 허용
 User-agent: *
+Allow: /
+
+# 주요 검색엔진
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+# 주요 AI 검색·학습 크롤러
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://hisports-promo-site.vercel.app/sitemap.xml
