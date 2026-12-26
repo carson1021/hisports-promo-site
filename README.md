@@ -30,13 +30,14 @@
 | `images/haidal-main.jpg` | 하이달 마스코트 (원본) + `haidal-main.webp` |
 | `images/homerundal.jpg` | 홈런달의 타격 준비 (원본) + `homerundal.webp` |
 | `images/logo-hi-navy.png` · `logo-hi-white.png` | 헤더용(네이비)·푸터용(화이트) HI 로고 + 파비콘(`favicon-hi.png`, `apple-touch-icon.png`) |
+| `images/og-share-1200x630.jpg` | 카카오톡·SNS 공유 전용 이미지 — 1200×630 JPG (`og:image`·`twitter:image`) |
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
-| `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중등 & 성인 야구 회원 모집) 포스터 — 1280×720 |
+| `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중·고등 & 성인 야구 회원 모집 v2) 포스터 — 1280×720, v2 `frame_01_intro.png`에서 변환 |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
-| `videos/baseball-promo.mp4` | 초·중등 & 성인 야구 회원 모집 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 58.83초 · 약 4.2MB |
+| `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.6MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
 
 - 페이지는 `<picture>`로 **WebP를 먼저** 불러오고, 지원하지 않는 브라우저에서는 원본 PNG/JPG로 자동 대체됩니다.
-- 홍보 영상은 `#videos` 섹션에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video/`에 그대로 보관되어 있습니다.
+- 홍보 영상은 `#videos` 섹션에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video-v2/`에 그대로 보관되어 있습니다.
 - 이미지 경로는 모두 상대 경로(`images/...`)라서 어떤 호스팅(Vercel·GitHub Pages·Netlify 등)에 올려도 그대로 동작합니다.
 
 ## 2. 배포 전에 꼭 할 일 — 자리표시자(placeholder) 주소 바꾸기
@@ -107,11 +108,15 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 | 항목 | 내용 |
 |---|---|
 | 상호 | 진접 하이스포츠센터 (하이유소년스포츠센터) |
-| 주소 | 경기도 남양주시 진접읍 주곡로 129 (주곡초등학교 뒷편) · 우편번호 12051 |
+| 주소 | 경기도 남양주시 진접읍 주곡로 129 (주곡중학교 뒤편) · 우편번호 12051 |
+| 좌표 (Kakao Map 지오코딩 검증) | 위도 37.726467 · 경도 127.207243 — `SportsActivityLocation` JSON-LD `geo` 및 `hasMap` 반영 |
 | 전화 | 031-559-1133 |
+| 문자 상담 | 010-2174-4142 (`sms:010-2174-4142`) — 밤시간·수업 중 문자 문의 환영 · `카톡 번호 복사` 버튼(번호 클립보드 복사 + 안내 토스트, 오픈카톡 링크 수신 시 교체 예정) |
+| 겨울방학 특강 공지 (`#notice`) | 초등부 2027. 1. 4.~2. 26.(7주) · 유치부 2026. 12. 28.~2027. 1. 12.(11일) — 네이버 블로그 공지(2026.11.23 / 12.07 / 12.25)에서 확인한 내용만 정리 |
+| 겨울방학 특강 팝업 | 첫 방문 시 화면 중앙 모달(`#notice-modal`, max-width 440px) — `자세히 보기`·`오늘 하루 보지 않기`(localStorage 당일 날짜)·`닫기(X)`·배경 클릭·ESC 닫기 |
 | 운영 시간 | 평일 13:00 ~ 21:00 |
-| 종목·대상 | 태권도 · 풋살(축구) · 야구 · 유아(학교)체육 / 유치·초·중·고 |
+| 종목·대상 | 유아체육 · 줄넘기 · 태권도 · 풋살(축구) · 야구 / 유치·초·중·고 (유아체육·줄넘기 집중 강조) |
 | 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
 | 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` · 비영리민간단체 하이스포츠클럽 `https://kscf123.imweb.me` |
 
-**의도적으로 넣지 않은 것**: 수강료·할인율·정확한 시간표·지도자(코치) 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다.
+**의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·지도자(코치) 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 확정 전인 `선착순 20명 10% / 2명 20%` 할인 문구는 넣지 않았습니다.)
