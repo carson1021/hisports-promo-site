@@ -30,7 +30,7 @@
 | `images/haidal-main.jpg` | 하이달 마스코트 (원본) + `haidal-main.webp` |
 | `images/taekwondal.jpg` | 태권달 — 검은 띠 태권도 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `taekwondal.webp` |
 | `images/shootdal.jpg` | 슛달 — 축구공을 든 풋살(축구) 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `shootdal.webp` |
-| `images/homerundal.jpg` | 홈런달의 타격 준비 — 1000×1000 정사각 흰 배경 (`강속달_홈런달_A4.pdf` 내장 원화 추출, 카드 프레임에 맞춰 정사각 재구성) + `homerundal.webp` |
+| `images/homerundal.jpg` | 홈런달의 타격 준비 — 1000×1000 정사각 흰 배경 (홈런달 A4 PDF 내장 원화 추출, 카드 프레임에 맞춰 정사각 재구성) + `homerundal.webp` |
 | `images/logo-hi-navy.png` · `logo-hi-white.png` | 헤더용(네이비)·푸터용(화이트) HI 로고 + 파비콘(`favicon-hi.png`, `apple-touch-icon.png`) |
 | `images/og-share-1200x630.jpg` | 카카오톡·SNS 공유 전용 이미지 — 1200×630 JPG (`og:image`·`twitter:image`) |
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
