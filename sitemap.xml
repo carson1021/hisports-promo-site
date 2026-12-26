@@ -51,6 +51,10 @@
       <image:loc>https://hisports-promo-site.vercel.app/images/poster-care-promo.jpg</image:loc>
       <image:title>등록회원 전용 무료 돌봄 안내 영상 포스터 — 하이스포츠센터</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/coach-ahn-heejin-portrait.jpg</image:loc>
+      <image:title>안희진 태권도 코치 — 진접 하이스포츠센터 전문 강사진</image:title>
+    </image:image>
   </url>
 
 </urlset>

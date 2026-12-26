@@ -95,6 +95,14 @@
     "sameAs": [
       "https://blog.naver.com/hisportscenter"
     ],
+    "employee": [
+      {
+        "@type": "Person",
+        "@id": "https://hisports-promo-site.vercel.app/#coach-ahn-heejin",
+        "name": "안희진",
+        "jobTitle": "태권도 코치"
+      }
+    ],
     "sport": ["태권도", "풋살", "축구", "야구", "유아체육", "줄넘기", "학교체육"],
     "areaServed": {
       "@type": "Place",
@@ -233,6 +241,54 @@
         "@type": "ImageObject",
         "url": "https://hisports-promo-site.vercel.app/images/logo-hi-navy.png"
       }
+    }
+  }
+  </script>
+
+  <!-- ===== Schema.org 구조화 데이터 6: 전문 강사진 — 안희진 태권도 코치 (Google E-E-A-T) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://hisports-promo-site.vercel.app/#coach-ahn-heejin",
+    "name": "안희진",
+    "alternateName": "안희진 태권도 코치",
+    "jobTitle": "태권도 코치",
+    "description": "진접 하이스포츠센터 태권도 코치. 용인대학교 태권도학과 졸업, 태권도 5단, 전) 한국대학태권도연맹 국가대표 시범단원. 국내 사범지도자 자격증·세계 태권도 겨루기 심판자격증 보유.",
+    "image": "https://hisports-promo-site.vercel.app/images/coach-ahn-heejin-portrait.jpg",
+    "url": "https://hisports-promo-site.vercel.app/#coaches",
+    "worksFor": {
+      "@type": "SportsActivityLocation",
+      "@id": "https://hisports-promo-site.vercel.app/#center",
+      "name": "진접 하이스포츠센터 (하이유소년스포츠센터)",
+      "url": "https://hisports-promo-site.vercel.app/"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "용인대학교 태권도학과"
+    },
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "국내 사범지도자 자격증" },
+      { "@type": "EducationalOccupationalCredential", "name": "세계 태권도 겨루기 심판자격증" },
+      { "@type": "EducationalOccupationalCredential", "name": "운동처방사 1급" },
+      { "@type": "EducationalOccupationalCredential", "name": "산후관리사 1급" },
+      { "@type": "EducationalOccupationalCredential", "name": "체형관리사 1급" },
+      { "@type": "EducationalOccupationalCredential", "name": "PILATES (MAT, REFORMER, CCB, ANATOMY)" },
+      { "@type": "EducationalOccupationalCredential", "name": "SALTEAD 체형분석 수료" }
+    ],
+    "award": [
+      "경민대학교 총장배 1위",
+      "한국체육대학교 총장배 2위",
+      "세계 태권도한마당 종합 4위",
+      "용인대학교 월례대회 개인 1위·단체 1위",
+      "K-classic 네추럴서울 피규어 체급 1위",
+      "NABBA NF 피규어 3위",
+      "전국 태권도대회 다수 입상"
+    ],
+    "knowsAbout": ["태권도", "태권도 겨루기 심판", "태권도 시범", "운동처방", "산후관리", "체형관리", "필라테스"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "세계 스포츠위원회 기록위원회"
     }
   }
   </script>
@@ -1148,6 +1204,199 @@
     .program-focus-list p { font-size: .9rem; line-height: 1.62; color: var(--muted); }
 
     /* =========================================================
+       8-1. 전문 강사진 (Google E-E-A-T · 네이비 에디토리얼 카드)
+       ========================================================= */
+    .coaches {
+      overflow: hidden;
+      background: linear-gradient(155deg, #0F2342 0%, #16325C 52%, #0B1D3A 100%);
+      color: #fff;
+    }
+    .coaches::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(640px 320px at 92% 4%, rgba(245, 183, 0, .20), transparent 70%),
+        radial-gradient(520px 360px at 2% 100%, rgba(217, 38, 46, .26), transparent 70%);
+      pointer-events: none;
+    }
+    .coaches::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(115deg, rgba(255, 255, 255, .03) 0 2px, transparent 2px 28px);
+      pointer-events: none;
+    }
+    .coaches .container { position: relative; z-index: 1; }
+    .coaches .section-title { color: #fff; }
+    .coaches .section-lead { color: rgba(255, 255, 255, .78); }
+
+    .coach-card {
+      display: grid;
+      grid-template-columns: minmax(0, 330px) minmax(0, 1fr);
+      gap: 34px;
+      align-items: stretch;
+      padding: 26px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 30px;
+      background: linear-gradient(165deg, rgba(255, 255, 255, .11), rgba(255, 255, 255, .035));
+      box-shadow: 0 30px 64px rgba(0, 0, 0, .30);
+    }
+
+    .coach-photo { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+    .coach-photo-frame {
+      position: relative;
+      display: block;
+      flex: 1 1 auto;
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, .92);
+      border-radius: 22px;
+      background: #E9EEF6;
+      aspect-ratio: 4 / 5;
+      box-shadow: 0 18px 38px rgba(0, 0, 0, .34);
+    }
+    /* 원본 포스터 구석의 태극기 문양을 부드럽게 눌러 주는 모서리 스크림 */
+    .coach-photo-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(170px 120px at 0% 0%, rgba(11, 29, 58, .9) 0%, rgba(11, 29, 58, .62) 42%, rgba(11, 29, 58, 0) 100%);
+      pointer-events: none;
+    }
+    .coach-photo-frame picture { width: 100%; height: 100%; }
+    .coach-photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+    .coach-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: rgba(15, 35, 66, .88);
+      color: #fff;
+      font-size: .84rem;
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, .28);
+    }
+    .coach-badge .icon { width: 15px; height: 15px; color: var(--gold); }
+    .coach-origin {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid rgba(255, 255, 255, .30);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .06);
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 800;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+    }
+    .coach-origin:hover { background: #fff; border-color: #fff; color: var(--navy); }
+    .coach-origin .icon { width: 16px; height: 16px; }
+
+    .coach-body { display: flex; flex-direction: column; min-width: 0; padding: 4px 4px 2px 0; }
+    .coach-role {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      color: var(--gold-light);
+    }
+    .coach-name {
+      margin-top: 6px;
+      font-size: clamp(1.55rem, 2.3vw, 1.95rem);
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+    .coach-name small { margin-left: 5px; font-size: .56em; font-weight: 800; letter-spacing: -0.01em; color: var(--gold); }
+    .coach-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .coach-chips li {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border: 1px solid rgba(245, 183, 0, .48);
+      border-radius: 999px;
+      background: rgba(245, 183, 0, .14);
+      color: var(--gold-light);
+      font-size: .84rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+    .coach-chips .icon { width: 15px; height: 15px; }
+
+    .coach-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+    .coach-group {
+      padding: 15px 17px 16px;
+      border: 1px solid rgba(255, 255, 255, .14);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, .055);
+    }
+    .coach-group--wide { grid-column: 1 / -1; }
+    .coach-group h4 { display: flex; align-items: center; gap: 8px; font-size: .95rem; font-weight: 900; letter-spacing: -0.01em; color: #fff; }
+    .coach-group h4 .icon { width: 18px; height: 18px; color: var(--gold); }
+    .coach-group ul { display: grid; gap: 5px; margin-top: 10px; }
+    .coach-group li { position: relative; padding-left: 13px; font-size: .88rem; line-height: 1.55; color: rgba(255, 255, 255, .86); }
+    .coach-group li::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+    .coach-group--wide ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; row-gap: 6px; }
+
+    .coach-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 14px;
+      font-size: .82rem;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, .62);
+    }
+    .coach-note .icon { width: 16px; height: 16px; margin-top: 2px; flex: none; color: var(--gold); }
+
+    /* 전문 강사진 — 프로필 원본 라이트박스 */
+    .coach-modal { position: fixed; inset: 0; z-index: 420; display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .coach-modal[hidden] { display: none; }
+    .coach-modal-backdrop { position: absolute; inset: 0; background: rgba(6, 16, 34, .76); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .coach-modal-dialog {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 520px;
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 22px;
+      background: #0B1D3A;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, .5);
+      animation: noticeModalIn .22s ease both;
+    }
+    .coach-modal-bar { display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 18px; border-bottom: 1px solid var(--line); background: #fff; }
+    .coach-modal-bar strong { flex: 1 1 auto; min-width: 0; font-size: .92rem; font-weight: 900; letter-spacing: -0.02em; color: var(--navy); }
+    .coach-modal-raw { display: inline-flex; align-items: center; gap: 4px; flex: none; font-size: .8rem; font-weight: 800; color: var(--navy-600); white-space: nowrap; }
+    .coach-modal-raw:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .coach-modal-close { flex: none; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: #fff; color: var(--navy); cursor: pointer; }
+    .coach-modal-close:hover { background: #EEF3FA; }
+    .coach-modal-close .icon { width: 19px; height: 19px; }
+    .coach-modal-scroll { overflow-y: auto; overscroll-behavior: contain; }
+    .coach-modal-scroll img { width: 100%; height: auto; }
+
+    /* =========================================================
        9. 하이달 삼총사
        ========================================================= */
     .mascots { background: linear-gradient(180deg, #FFFFFF 0%, #EEF6FF 100%); }
@@ -1854,6 +2103,9 @@
     @media (max-width: 1100px) {
       .main-nav a { padding: 9px 11px; font-size: .9rem; }
       .header-inner { gap: 8px; }
+      .coach-card { grid-template-columns: 1fr; gap: 22px; padding: 20px; }
+      .coach-photo { max-width: 360px; width: 100%; margin-inline: auto; }
+      .coach-body { padding: 0; }
     }
 
     @media (max-width: 1080px) {
@@ -1907,6 +2159,10 @@
       .shuttle-visual { max-width: 420px; margin-inline: auto; width: 100%; }
 
       .mascot-grid { grid-template-columns: 1fr 1fr; }
+
+      .coach-card { grid-template-columns: 1fr; gap: 22px; padding: 20px; }
+      .coach-photo { max-width: 340px; width: 100%; margin-inline: auto; }
+      .coach-body { padding: 0; }
 
       .winter-grid { grid-template-columns: 1fr; gap: 36px; }
       .winter-media { max-width: 440px; }
@@ -1966,6 +2222,19 @@
       .mascot-banner picture { max-width: 230px; width: 100%; margin-inline: auto; }
       .mascot-banner figcaption { align-items: center; text-align: center; }
       .mascot-banner-desc { font-size: .94rem; }
+      .coach-card { padding: 16px; gap: 18px; border-radius: 24px; }
+      .coach-photo { max-width: 300px; gap: 10px; }
+      .coach-photo-frame { border-width: 3px; border-radius: 18px; }
+      .coach-badge { left: 9px; bottom: 9px; padding: 7px 11px; font-size: .78rem; }
+      .coach-chips { gap: 6px; margin-top: 12px; }
+      .coach-chips li { padding: 6px 11px; font-size: .8rem; }
+      .coach-groups { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+      .coach-group { padding: 14px 15px 15px; }
+      .coach-group--wide ul { grid-template-columns: 1fr; }
+      .coach-modal { padding: 10px; }
+      .coach-modal-bar { gap: 7px; padding: 8px 8px 8px 13px; }
+      .coach-modal-bar strong { font-size: .82rem; }
+      .coach-modal-raw { font-size: .72rem; }
       .video-body { padding: 18px 18px 20px; }
       .video-card h3 { font-size: 1.1rem; }
 
@@ -2232,6 +2501,7 @@
         <a href="#notice">공지사항</a>
         <a href="#videos">홍보 영상</a>
         <a href="#programs">종목 안내</a>
+        <a href="#coaches">강사진</a>
         <a href="#shuttle">안전 셔틀</a>
         <a href="#winter">겨울방학</a>
         <a href="#location">오시는 길</a>
@@ -2656,6 +2926,88 @@
     </section>
 
     <!-- =========================================================
+         전문 강사진 (Google E-E-A-T — 안희진 태권도 코치)
+         ========================================================= -->
+    <section class="section coaches" id="coaches" aria-labelledby="coaches-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--gold">COACHES · 전문 강사진</p>
+          <h2 class="section-title" id="coaches-title">전문 강사진</h2>
+          <p class="section-lead">아이들이 배우는 종목의 지도진을 소개합니다. 태권도 안희진 코치님의 학력·자격과 수상, 활동 경력을 확인해 보세요.</p>
+        </div>
+
+        <article class="coach-card reveal" aria-labelledby="coach-ahn-name">
+          <figure class="coach-photo">
+            <div class="coach-photo-frame">
+              <picture>
+                <source srcset="images/coach-ahn-heejin-portrait.webp" type="image/webp">
+                <img src="images/coach-ahn-heejin-portrait.jpg" width="600" height="750" loading="lazy" decoding="async" alt="태권도복을 입고 환하게 웃고 있는 안희진 태권도 코치 — 진접 하이스포츠센터 전문 강사진">
+              </picture>
+              <span class="coach-badge"><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg>태권도 · 안희진 코치</span>
+            </div>
+            <a class="coach-origin" href="images/coach-ahn-heejin-card.jpg" data-coach-modal-open aria-controls="coach-modal">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>프로필 원본 보기
+            </a>
+          </figure>
+
+          <div class="coach-body">
+            <p class="coach-role">TAEKWONDO · 태권도 코치</p>
+            <h3 class="coach-name" id="coach-ahn-name">안희진<small>코치</small></h3>
+
+            <ul class="coach-chips" aria-label="안희진 코치 핵심 이력">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>용인대 태권도학과</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg>태권도 5단</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>전 국가대표 시범단</li>
+            </ul>
+
+            <div class="coach-groups">
+              <section class="coach-group" aria-labelledby="coach-group-edu">
+                <h4 id="coach-group-edu"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>학력 · 자격</h4>
+                <ul>
+                  <li>용인대학교 태권도학과 졸업</li>
+                  <li>태권도 5단 · 용무도 1단 · 유도 1단</li>
+                  <li>국내 사범지도자 자격증 · 세계 태권도 겨루기 심판자격증</li>
+                  <li>세계 스포츠위원회 기록위원회 위원</li>
+                  <li>운동처방사 1급 · 산후관리사 1급 · 체형관리사 1급</li>
+                  <li>PILATES (MAT, REFORMER, CCB, ANATOMY) · SALTEAD 체형분석 수료</li>
+                </ul>
+              </section>
+
+              <section class="coach-group" aria-labelledby="coach-group-award">
+                <h4 id="coach-group-award"><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg>수상 경력</h4>
+                <ul>
+                  <li>경민대학교 총장배 1위 · 한국체육대학교 총장배 2위</li>
+                  <li>세계 태권도한마당 종합 4위</li>
+                  <li>용인대학교 월례대회 개인 1위 · 단체 1위</li>
+                  <li>K-classic 네추럴서울 피규어 체급 1위 · NABBA NF 피규어 3위</li>
+                  <li>전국 태권도대회 다수 입상</li>
+                </ul>
+              </section>
+
+              <section class="coach-group coach-group--wide" aria-labelledby="coach-group-career">
+                <h4 id="coach-group-career"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>주요 활동 및 경력</h4>
+                <ul>
+                  <li>전) 한국대학태권도연맹 국가대표 시범단원 · 전) NOLJA시범단원</li>
+                  <li>전) 미국 버지니아주 드래곤용인 Master · 전) 호주 프로디지마샬아츠 Master</li>
+                  <li>전) 여성전용 핏걸 트레이너 Trainer · 전) 여성전용 레이디짐 Trainer · 전) 플리스짐 Trainer</li>
+                  <li>전) 경희대 하안태권도장 · 경희대 진무태권도장 · 용인대 차오름태권도장 메인사범</li>
+                  <li>태사모 전국대회 개막식 초청시범 · 인천아시아 유소년 축구페스티벌 개막식공연</li>
+                  <li>제3야전군 시범단 외국인초청 시범 · 중국선양파견 시범</li>
+                  <li>태권도 퍼포먼스 '우드랜드' 공연</li>
+                </ul>
+              </section>
+            </div>
+
+            <p class="coach-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+              <span>※ 종목별 다른 지도진 프로필도 순차적으로 업데이트할 예정입니다.</span>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
          하이달 삼총사
          ========================================================= -->
     <section class="section mascots" id="mascots" aria-labelledby="mascots-title">
@@ -2924,6 +3276,7 @@
             <li><a href="#notice">공지사항</a></li>
             <li><a href="#videos">홍보 영상</a></li>
             <li><a href="#programs">종목 안내</a></li>
+            <li><a href="#coaches">강사진</a></li>
             <li><a href="#shuttle">안전 셔틀</a></li>
             <li><a href="#winter">겨울방학</a></li>
             <li><a href="#location">오시는 길</a></li>
@@ -2987,6 +3340,26 @@
       <div class="notice-modal-cta">
         <button type="button" class="btn btn-primary" id="notice-modal-more">자세히 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <button type="button" class="btn btn-ghost" id="notice-modal-today">오늘 하루 보지 않기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       전문 강사진 — 프로필 원본 보기 라이트박스
+       ========================================================= -->
+  <div class="coach-modal" id="coach-modal" role="dialog" aria-modal="true" aria-labelledby="coach-modal-title" hidden>
+    <div class="coach-modal-backdrop" data-coach-modal-close></div>
+    <div class="coach-modal-dialog" role="document">
+      <div class="coach-modal-bar">
+        <strong id="coach-modal-title">안희진 태권도 코치 · 프로필 원본</strong>
+        <a class="coach-modal-raw" href="images/coach-ahn-heejin-card.jpg" target="_blank" rel="noopener noreferrer">원본 이미지 열기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+        <button type="button" class="coach-modal-close" data-coach-modal-close aria-label="프로필 원본 닫기"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="coach-modal-scroll">
+        <picture>
+          <source srcset="images/coach-ahn-heejin-card.webp" type="image/webp">
+          <img src="images/coach-ahn-heejin-card.jpg" width="800" height="1130" alt="안희진 태권도 코치 프로필 카드 — 학력사항 및 자격증, 수상 경력, 활동 및 경력" loading="lazy" decoding="async">
+        </picture>
       </div>
     </div>
   </div>
@@ -3152,6 +3525,36 @@
         });
         document.addEventListener('keydown', function (e) {
           if (e.key === 'Escape' && !noticeModal.hidden) closeNoticeModal();
+        });
+      }
+
+      /* 전문 강사진 — 프로필 원본 라이트박스 (JS 없으면 새 창으로 원본 이미지 열림) */
+      var coachModal = document.getElementById('coach-modal');
+      var lastCoachTrigger = null;
+      var closeCoachModal = function () {
+        if (!coachModal || coachModal.hidden) return;
+        coachModal.hidden = true;
+        if (!noticeModal || noticeModal.hidden) document.body.classList.remove('modal-open');
+        if (lastCoachTrigger && typeof lastCoachTrigger.focus === 'function') lastCoachTrigger.focus();
+      };
+      if (coachModal) {
+        document.addEventListener('click', function (e) {
+          var opener = e.target && e.target.closest ? e.target.closest('[data-coach-modal-open]') : null;
+          if (opener) {
+            if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+            e.preventDefault();
+            lastCoachTrigger = opener;
+            coachModal.hidden = false;
+            document.body.classList.add('modal-open');
+            var coachCloseBtn = coachModal.querySelector('.coach-modal-close');
+            if (coachCloseBtn) coachCloseBtn.focus();
+            return;
+          }
+          var closer = e.target && e.target.closest ? e.target.closest('[data-coach-modal-close]') : null;
+          if (closer) closeCoachModal();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !coachModal.hidden) closeCoachModal();
         });
       }
     })();

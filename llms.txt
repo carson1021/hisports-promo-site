@@ -28,6 +28,15 @@
 - 풋살(축구): 실내 수업, 공 다루기 기본기와 팀워크
 - 야구: 사계절 쾌적한 실내 야구장, 타격·수비·송구 기본기. 초·중·고등 야구반 및 성인 야구반 문의 환영 (성인은 일대일 개인 레슨·소그룹 수업)
 
+## 전문 강사진
+
+- **안희진 — 태권도 코치** (진접 하이스포츠센터)
+  - 학력 및 자격: 용인대학교 태권도학과 졸업 · 태권도 5단 / 용무도 1단 / 유도 1단 · 국내 사범지도자 자격증 · 세계 태권도 겨루기 심판자격증 · 세계 스포츠위원회 기록위원회 위원 · 운동처방사 1급 / 산후관리사 1급 / 체형관리사 1급 · PILATES (MAT, REFORMER, CCB, ANATOMY) · SALTEAD 체형분석 수료
+  - 수상 경력: 경민대학교 총장배 1위 · 한국체육대학교 총장배 2위 · 세계 태권도한마당 종합 4위 · 용인대학교 월례대회 개인 1위·단체 1위 · K-classic 네추럴서울 피규어 체급 1위 · NABBA NF 피규어 3위 · 전국 태권도대회 다수 입상
+  - 주요 활동 및 경력: 전) 한국대학태권도연맹 국가대표 시범단원 · 전) NOLJA시범단원 · 전) 미국 버지니아주 드래곤용인 Master · 전) 호주 프로디지마샬아츠 Master · 전) 여성전용 핏걸 트레이너 Trainer · 전) 여성전용 레이디짐 Trainer · 전) 플리스짐 Trainer · 전) 경희대 하안태권도장·경희대 진무태권도장·용인대 차오름태권도장 메인사범 · 태사모 전국대회 개막식 초청시범 · 인천아시아 유소년 축구페스티벌 개막식공연 · 제3야전군 시범단 외국인초청 시범 · 중국선양파견 시범 · 태권도 퍼포먼스 '우드랜드' 공연
+  - 프로필 원본 이미지: https://hisports-promo-site.vercel.app/images/coach-ahn-heejin-card.jpg
+- 종목별 다른 지도진 프로필도 순차적으로 업데이트할 예정입니다.
+
 ## 무료 돌봄 (등록회원 전용)
 
 - 맞벌이 가정의 돌봄 걱정을 덜어 드리기 위해 하이스포츠센터 **등록회원 전용 무료 돌봄**을 운영합니다. (센터에 등록된 회원만 이용할 수 있습니다)
@@ -75,6 +84,7 @@
 - 공지사항(2027 겨울방학 특강 접수 안내): https://hisports-promo-site.vercel.app/#notice
 - 홍보 영상(1분 소개, 초·중·고등 & 성인 야구 회원 모집, 등록회원 전용 무료 돌봄 안내): https://hisports-promo-site.vercel.app/#videos
 - 종목 안내: https://hisports-promo-site.vercel.app/#programs
+- 전문 강사진(안희진 태권도 코치): https://hisports-promo-site.vercel.app/#coaches
 - 안전 셔틀: https://hisports-promo-site.vercel.app/#shuttle
 - 오시는 길: https://hisports-promo-site.vercel.app/#location
 - 네이버 블로그: https://blog.naver.com/hisportscenter
