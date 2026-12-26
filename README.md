@@ -28,7 +28,9 @@
 | `images/haidal-trio.png` | 하이달 삼총사 (원본) + `haidal-trio.webp` |
 | `images/winter-special.png` | 겨울방학 썸네일 (원본) + `winter-special.webp` |
 | `images/haidal-main.jpg` | 하이달 마스코트 (원본) + `haidal-main.webp` |
-| `images/homerundal.jpg` | 홈런달의 타격 준비 (원본) + `homerundal.webp` |
+| `images/taekwondal.jpg` | 태권달 — 검은 띠 태권도 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `taekwondal.webp` |
+| `images/shootdal.jpg` | 슛달 — 축구공을 든 풋살(축구) 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `shootdal.webp` |
+| `images/homerundal.jpg` | 홈런달의 타격 준비 — 1000×1000 정사각 흰 배경 (`강속달_홈런달_A4.pdf` 내장 원화 추출, 카드 프레임에 맞춰 정사각 재구성) + `homerundal.webp` |
 | `images/logo-hi-navy.png` · `logo-hi-white.png` | 헤더용(네이비)·푸터용(화이트) HI 로고 + 파비콘(`favicon-hi.png`, `apple-touch-icon.png`) |
 | `images/og-share-1200x630.jpg` | 카카오톡·SNS 공유 전용 이미지 — 1200×630 JPG (`og:image`·`twitter:image`) |
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
@@ -117,6 +119,6 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 | 운영 시간 | 평일 13:00 ~ 21:00 |
 | 종목·대상 | 유아체육 · 줄넘기 · 태권도 · 풋살(축구) · 야구 / 유치·초·중·고 (유아체육·줄넘기 집중 강조) |
 | 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
-| 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` · 비영리민간단체 하이스포츠클럽 `https://kscf123.imweb.me` |
+| 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` |
 
 **의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·지도자(코치) 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 아직 확정 전인 할인 문구는 넣지 않았습니다.)

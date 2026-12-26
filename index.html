@@ -92,8 +92,7 @@
       }
     ],
     "sameAs": [
-      "https://blog.naver.com/hisportscenter",
-      "https://kscf123.imweb.me"
+      "https://blog.naver.com/hisportscenter"
     ],
     "sport": ["태권도", "풋살", "축구", "야구", "유아체육", "줄넘기", "학교체육"],
     "areaServed": {
@@ -1092,9 +1091,56 @@
        ========================================================= */
     .mascots { background: linear-gradient(180deg, #FFFFFF 0%, #EEF6FF 100%); }
 
+    .mascot-banner {
+      display: grid;
+      grid-template-columns: minmax(0, 250px) minmax(0, 1fr);
+      gap: 30px;
+      align-items: center;
+      margin-bottom: 24px;
+      padding: 26px 34px 26px 26px;
+      border: 1px solid #CFE3F8;
+      border-radius: 28px;
+      background: linear-gradient(120deg, #FFFFFF 0%, #E9F4FF 100%);
+      box-shadow: 0 14px 34px rgba(15, 35, 66, .09);
+    }
+    .mascot-banner picture {
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      border: 1px solid #E6EFF9;
+      border-radius: 20px;
+      background: #fff;
+    }
+    .mascot-banner img { width: 100%; height: 100%; object-fit: contain; }
+    .mascot-banner figcaption {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .mascot-banner-tag {
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: #FDECEC;
+      font-size: .78rem;
+      font-weight: 900;
+      letter-spacing: .04em;
+      color: var(--red);
+    }
+    .mascot-banner figcaption strong {
+      font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+    }
+    .mascot-banner-desc {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
     .mascot-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
       align-items: stretch;
     }
@@ -1698,6 +1744,8 @@
 
     @media (max-width: 1024px) {
       .program-grid { grid-template-columns: repeat(2, 1fr); }
+      .mascot-grid { grid-template-columns: repeat(2, 1fr); }
+      .mascot-banner { grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 22px; padding: 22px 26px 22px 22px; }
     }
 
     @media (max-width: 900px) {
@@ -1737,7 +1785,6 @@
       .shuttle-visual { max-width: 420px; margin-inline: auto; width: 100%; }
 
       .mascot-grid { grid-template-columns: 1fr 1fr; }
-      .mascot-trio { grid-column: 1 / -1; }
 
       .winter-grid { grid-template-columns: 1fr; gap: 36px; }
       .winter-media { max-width: 440px; }
@@ -1792,6 +1839,10 @@
       .program-card { padding: 26px 20px 20px; }
       .program-focus { grid-template-columns: 1fr; gap: 18px; padding: 24px 20px; }
       .program-focus-list { grid-template-columns: 1fr; }
+      .mascot-banner { grid-template-columns: 1fr; gap: 16px; padding: 18px; border-radius: 22px; }
+      .mascot-banner picture { max-width: 230px; width: 100%; margin-inline: auto; }
+      .mascot-banner figcaption { align-items: center; text-align: center; }
+      .mascot-banner-desc { font-size: .94rem; }
       .video-body { padding: 18px 18px 20px; }
       .video-card h3 { font-size: 1.1rem; }
 
@@ -1833,7 +1884,6 @@
       .brand-mark { width: 44px; height: 30px; }
       .brand-text strong { font-size: .88rem; }
       .header-cta { padding: 8px 11px; font-size: .8rem; }
-      .mascot-grid { grid-template-columns: 1fr; }
     }
 
     /* =========================================================
@@ -2422,23 +2472,24 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow eyebrow--sky">HI CHARACTER · 하이달</p>
-          <h2 class="section-title" id="mascots-title">하이달 삼총사</h2>
-          <p class="section-lead">태권도·풋살·야구를 좋아하는 수달 친구들, 진접 하이스포츠센터의 공식 마스코트 하이달 삼총사입니다.</p>
+          <h2 class="section-title" id="mascots-title">하이달 친구들</h2>
+          <p class="section-lead">태권도·풋살·야구를 좋아하는 수달 친구들! 진접 하이스포츠센터의 공식 마스코트 하이달과 하이달 삼총사를 소개합니다.</p>
         </div>
 
-        <div class="mascot-grid">
-          <figure class="mascot-card mascot-trio reveal">
-            <picture>
-              <source srcset="images/haidal-trio.webp" type="image/webp">
-              <img src="images/haidal-trio.png" width="1024" height="1024" loading="lazy" decoding="async" alt="하이달 삼총사 — 태권도복·축구복·야구복을 입은 수달 마스코트 세 마리, 진접 하이스포츠센터">
-            </picture>
-            <figcaption>
-              <strong>하이달 삼총사</strong>
-              <span>태권도·풋살·야구를 책임지는 진접 하이스포츠센터의 수달 친구들</span>
-            </figcaption>
-          </figure>
+        <figure class="mascot-banner reveal">
+          <picture>
+            <source srcset="images/haidal-trio.webp" type="image/webp">
+            <img src="images/haidal-trio.png" width="1024" height="1024" loading="lazy" decoding="async" alt="하이달 삼총사 — 태권도복·축구복·야구복을 입은 수달 마스코트 세 마리, 진접 하이스포츠센터">
+          </picture>
+          <figcaption>
+            <span class="mascot-banner-tag">TEAM · 하이달 삼총사</span>
+            <strong>하이달 삼총사</strong>
+            <span class="mascot-banner-desc">태권도·풋살·야구를 책임지는 진접 하이스포츠센터의 수달 친구들. 태권달 · 슛달 · 홈런달 삼총사가 함께합니다.</span>
+          </figcaption>
+        </figure>
 
-          <figure class="mascot-card mascot-side reveal" style="--d:.08s">
+        <div class="mascot-grid">
+          <figure class="mascot-card mascot-side reveal">
             <picture>
               <source srcset="images/haidal-main.webp" type="image/webp">
               <img src="images/haidal-main.jpg" width="1254" height="1254" loading="lazy" decoding="async" alt="손을 흔들며 반갑게 인사하는 진접 하이스포츠센터 마스코트 하이달">
@@ -2449,10 +2500,32 @@
             </figcaption>
           </figure>
 
-          <figure class="mascot-card mascot-side mascot-side--homerun reveal" style="--d:.14s">
+          <figure class="mascot-card mascot-side reveal" style="--d:.06s">
+            <picture>
+              <source srcset="images/taekwondal.webp" type="image/webp">
+              <img src="images/taekwondal.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="검은 띠 태권도복을 입고 주먹을 불끈 쥔 태권달 — 진접 하이스포츠센터 태권도 마스코트">
+            </picture>
+            <figcaption>
+              <strong>태권달</strong>
+              <span>검은 띠를 두른 태권도 담당 친구</span>
+            </figcaption>
+          </figure>
+
+          <figure class="mascot-card mascot-side reveal" style="--d:.12s">
+            <picture>
+              <source srcset="images/shootdal.webp" type="image/webp">
+              <img src="images/shootdal.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="축구공을 옆에 끼고 주먹을 쥔 슛달 — 진접 하이스포츠센터 풋살(축구) 마스코트">
+            </picture>
+            <figcaption>
+              <strong>슛달</strong>
+              <span>축구공을 든 풋살(축구) 담당 친구</span>
+            </figcaption>
+          </figure>
+
+          <figure class="mascot-card mascot-side mascot-side--homerun reveal" style="--d:.18s">
             <picture>
               <source srcset="images/homerundal.webp" type="image/webp">
-              <img src="images/homerundal.jpg" width="1054" height="1492" loading="lazy" decoding="async" alt="야구 배트를 치켜들고 타격 준비를 하는 홈런달 — 진접 하이스포츠센터 야구 마스코트">
+              <img src="images/homerundal.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="야구 배트를 치켜들고 타격 준비를 하는 홈런달 — 진접 하이스포츠센터 야구 마스코트">
             </picture>
             <figcaption>
               <strong>홈런달</strong>
@@ -2605,7 +2678,6 @@
               <a class="btn btn-naver" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">네이버지도<span class="btn-extra">에서 찾기</span> <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
               <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">구글 지도에서 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
               <a class="btn btn-ghost" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
-              <a class="btn btn-ghost btn--wide" href="https://kscf123.imweb.me" target="_blank" rel="noopener noreferrer">비영리민간단체 하이스포츠클럽 (kscf123.imweb.me) <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
             </div>
           </div>
 
@@ -2660,7 +2732,6 @@
             <li><a href="#winter">겨울방학</a></li>
             <li><a href="#location">오시는 길</a></li>
             <li><a href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://kscf123.imweb.me" target="_blank" rel="noopener noreferrer">하이스포츠클럽 <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li>
           </ul>
         </div>
       </div>

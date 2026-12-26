@@ -28,6 +28,14 @@
       <image:title>하이달 — 진접 하이스포츠센터 마스코트</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/taekwondal.jpg</image:loc>
+      <image:title>태권달 — 진접 하이스포츠센터 태권도 마스코트</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/shootdal.jpg</image:loc>
+      <image:title>슛달 — 진접 하이스포츠센터 풋살(축구) 마스코트</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://hisports-promo-site.vercel.app/images/homerundal.jpg</image:loc>
       <image:title>홈런달의 타격 준비 — 진접 하이스포츠센터 야구 마스코트</image:title>
     </image:image>
