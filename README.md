@@ -3,7 +3,7 @@
 > 한곳에서 배우고, 안전하게 귀가하는 **진접 하이스포츠센터(하이유소년스포츠센터)** 홍보 전용 1페이지.
 > 외부 라이브러리·빌드 도구 없이 `index.html` 하나로 동작하는 정적 사이트입니다. (Google SEO·구조화 데이터·Open Graph 포함)
 
-## 0. 운영(배포) 정보 — 2026-12-26 배포 완료
+## 0. 운영(배포) 정보 — 2026-12-27 배포 완료
 
 | 항목 | 주소 |
 |---|---|
@@ -36,14 +36,17 @@
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
 | `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중·고등 & 성인 야구 회원 모집 v2) 포스터 — 1280×720, v2 `frame_01_intro.png`에서 변환 |
 | `images/poster-care-promo.jpg` | 홍보 영상 3(등록회원 전용 무료 돌봄 안내) 포스터 — 1280×720 (`documents/hisports-care-video/slides/s2_care.png`에서 변환) |
+| `images/poster-story-shorts.jpg` | 30초 세로 스토리 쇼츠 포스터 — 720×1280 (AI 실사 첫 프레임 `work/story-shorts/frames/c6_smile_wave_v2.png`에서 변환) |
 | `images/coach-ahn-heejin-portrait.jpg` · `.webp` | 안희진 태권도 코치 프로필 사진 — 600×750(4:5), 프로필 카드 오른쪽 위 웃는 사진을 크롭·2배 업스케일 (`documents/hisports-coaches/안희진_태권도_코치_프로필.png` 원본) |
 | `images/coach-ahn-heejin-card.jpg` · `.webp` | 안희진 태권도 코치 프로필 카드 원본 — 800×1130, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
 | `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.2MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
 | `videos/care-promo.mp4` | 등록회원 전용 무료 돌봄 안내 영상 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 57.20초 · 약 3.9MB (원본 1080p: `documents/hisports-care-video/`) |
+| `videos/story-shorts.mp4` | 30초 세로(9:16) 스토리 쇼츠 「인사도 못 하던 아이, 몇 주 뒤 달라진 모습」 — 720×1280 · 30fps · H.264 High/yuv420p · CRF 32 · +faststart · AAC 128k/48kHz · 32.72초 · 약 3.1MB (원본 1080×1920: `documents/hisports-shorts-story/`) |
 
 - 페이지는 `<picture>`로 **WebP를 먼저** 불러오고, 지원하지 않는 브라우저에서는 원본 PNG/JPG로 자동 대체됩니다.
 - 홍보 영상은 `#videos` 섹션(데스크톱 3열 · 1023px 이하 2열 · 900px 이하 1열, 카드 높이 동일)에서 `<video controls preload="metadata" playsinline poster="...">`로 바로 재생됩니다. 원본(1920×1080)은 `documents/hisports-promo-video/`, `documents/hisports-baseball-video-v2/`, `documents/hisports-care-video/`에 그대로 보관되어 있습니다.
+- **세로 쇼츠(9:16) 하이라이트 카드**는 가로 영상 3열 그리드 바로 아래에 배치했습니다. PC에서는 왼쪽 9:16 세로 플레이어 + 오른쪽 스토리 요약·상담 버튼, 900px 이하에서는 자연스럽게 세로 스택으로 흐릅니다. `VideoObject` JSON-LD 6번째 블록(`#video-story-shorts`)과 `sitemap.xml` 포스터에도 반영했습니다.
 - 이미지 경로는 모두 상대 경로(`images/...`)라서 어떤 호스팅(Vercel·GitHub Pages·Netlify 등)에 올려도 그대로 동작합니다.
 
 ## 2. 배포 전에 꼭 할 일 — 자리표시자(placeholder) 주소 바꾸기
@@ -125,6 +128,7 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 | 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
 | 무료 돌봄 | 맞벌이 가정의 돌봄 걱정을 덜어 드리기 위한 **하이스포츠센터 등록회원 전용 무료 돌봄** 운영 — 세부 시간·이용 방법은 전화(031-559-1133)·문자(010-2174-4142) 상담 (`#strengths` 04 카드 · `#videos` 3번째 영상) |
 | 전문 강사진 (`#coaches`) | **안희진 태권도 코치** — 학력·자격, 수상 경력, 주요 활동 및 경력은 코치님 프로필 카드(원본 이미지)에 적힌 내용을 그대로 옮겼습니다. 「프로필 원본 보기」로 원본 카드 이미지를 모달(`#coach-modal`)로 볼 수 있고, JSON-LD `Person`(`#coach-ahn-heejin`) 으로 구조화했습니다. (종목별 다른 지도진 프로필은 순차 업데이트 예정 안내문 포함) |
+| 30초 스토리 쇼츠 (`#videos`) | 「인사도 못 하던 아이, 몇 주 뒤 달라진 모습」 — AI 실사 영상 + 성우 나레이션 + 배경음악 + 자막으로 제작한 세로(9:16) 연출 스토리. 안내문 `*연출된 스토리 영상입니다` 표기. 엔딩 카드: 진접 하이스포츠센터 · 주곡중학교 뒤편 · 문자 상담 010-2174-4142 · hisports-promo-site.vercel.app |
 | 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` |
 
 **의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·안희진 코치 외 다른 지도진 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 아직 확정 전인 할인 문구는 넣지 않았습니다.)

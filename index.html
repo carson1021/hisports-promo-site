@@ -245,7 +245,35 @@
   }
   </script>
 
-  <!-- ===== Schema.org 구조화 데이터 6: 전문 강사진 — 안희진 태권도 코치 (Google E-E-A-T) ===== -->
+  <!-- ===== Schema.org 구조화 데이터 6: 홍보 영상 4 — 세로 스토리 쇼츠 (30초) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": "https://hisports-promo-site.vercel.app/#video-story-shorts",
+    "name": "인사도 못 하던 아이, 몇 주 뒤 달라진 모습 — 진접 하이스포츠센터 30초 스토리 쇼츠",
+    "description": "처음엔 인사 한마디도 못 하고 고개부터 숙이던 아이가 태권도 예절·자신감, 유아체육·줄넘기, 등록회원 전용 무료 돌봄 속에서 조금씩 달라지는 30초 세로(9:16) 스토리 쇼츠입니다. AI 실사 영상으로 제작한 연출된 스토리 영상입니다.",
+    "thumbnailUrl": "https://hisports-promo-site.vercel.app/images/poster-story-shorts.jpg",
+    "uploadDate": "2026-12-27",
+    "duration": "PT33S",
+    "contentUrl": "https://hisports-promo-site.vercel.app/videos/story-shorts.mp4",
+    "width": 720,
+    "height": 1280,
+    "inLanguage": "ko-KR",
+    "isFamilyFriendly": true,
+    "publisher": {
+      "@type": "Organization",
+      "name": "진접 하이스포츠센터 (하이유소년스포츠센터)",
+      "url": "https://hisports-promo-site.vercel.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-navy.png"
+      }
+    }
+  }
+  </script>
+
+  <!-- ===== Schema.org 구조화 데이터 7: 전문 강사진 — 안희진 태권도 코치 (Google E-E-A-T) ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -942,6 +970,118 @@
       color: var(--navy);
     }
     .video-cta { margin-top: auto; padding-top: 6px; }
+
+    /* 세로 쇼츠(9:16) 하이라이트 카드 — 3열 가로 영상 그리드 아래 */
+    .shorts-feature {
+      display: grid;
+      grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+      gap: 40px;
+      align-items: center;
+      margin-top: 28px;
+      padding: 30px 36px 30px 30px;
+      border: 1px solid #F0DFAE;
+      border-radius: var(--radius);
+      background:
+        radial-gradient(520px 300px at 100% 0%, rgba(245, 183, 0, .16), transparent 70%),
+        #fff;
+      box-shadow: 0 12px 30px rgba(15, 35, 66, .08);
+    }
+    .shorts-player {
+      position: relative;
+      width: 100%;
+      max-width: 340px;
+      margin-inline: auto;
+    }
+    .shorts-player video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 20px;
+      background: var(--navy-900);
+      box-shadow: 0 20px 44px rgba(15, 35, 66, .24);
+    }
+    .shorts-flag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(15, 35, 66, .78);
+      color: #fff;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .02em;
+      line-height: 1.4;
+      pointer-events: none;
+    }
+    .shorts-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+    .shorts-body h3 {
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-weight: 900;
+      line-height: 1.32;
+      letter-spacing: -0.03em;
+      color: var(--navy);
+      word-break: keep-all;
+    }
+    .shorts-lead {
+      font-size: .98rem;
+      line-height: 1.75;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+    .shorts-steps {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .shorts-steps li {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #F7F9FC;
+    }
+    .shorts-steps strong {
+      align-self: flex-start;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #FFF5D1;
+      color: #8A6808;
+      font-size: .76rem;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .shorts-steps span {
+      font-size: .87rem;
+      font-weight: 600;
+      line-height: 1.6;
+      color: var(--navy);
+      word-break: keep-all;
+    }
+    .shorts-note {
+      font-size: .8rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .shorts-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
 
     /* =========================================================
        7. 안전 셔틀 (네이비 밴드)
@@ -2120,6 +2260,7 @@
 
     @media (max-width: 1023px) {
       .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .shorts-feature { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 28px; padding: 24px; }
     }
 
     @media (max-width: 900px) {
@@ -2155,6 +2296,9 @@
 
       .strength-grid { gap: 16px; }
       .video-grid { grid-template-columns: 1fr; gap: 20px; }
+      .shorts-feature { grid-template-columns: 1fr; gap: 24px; padding: 22px 18px 24px; }
+      .shorts-player { max-width: 300px; }
+      .shorts-steps { grid-template-columns: 1fr; }
       .shuttle-grid { grid-template-columns: 1fr; gap: 34px; }
       .shuttle-visual { max-width: 420px; margin-inline: auto; width: 100%; }
 
@@ -2237,6 +2381,9 @@
       .coach-modal-raw { font-size: .72rem; }
       .video-body { padding: 18px 18px 20px; }
       .video-card h3 { font-size: 1.1rem; }
+      .shorts-player { max-width: 270px; }
+      .shorts-body h3 { font-size: 1.42rem; }
+      .shorts-cta .btn { flex: 1 1 100%; }
 
       .winter-cta { flex-direction: column; }
       .winter-cta .btn { width: 100%; }
@@ -2737,7 +2884,7 @@
         <div class="section-head reveal">
           <p class="eyebrow">VIDEO · 홍보 영상</p>
           <h2 class="section-title" id="videos-title">1분 영상으로 먼저 만나 보세요</h2>
-          <p class="section-lead">진접 하이스포츠센터 1분 소개 영상, 초·중·고등·성인 야구 회원 모집 영상, 등록회원 전용 무료 돌봄 안내 영상입니다. 재생 버튼을 누르면 바로 보실 수 있습니다.</p>
+          <p class="section-lead">진접 하이스포츠센터 1분 소개 영상, 초·중·고등·성인 야구 회원 모집 영상, 등록회원 전용 무료 돌봄 안내 영상입니다. 재생 버튼을 누르면 바로 보실 수 있습니다. 아래 세로 쇼츠는 한 아이의 달라진 모습을 담은 30초 스토리 영상입니다.</p>
         </div>
 
         <div class="video-grid">
@@ -2806,6 +2953,33 @@
             </div>
           </article>
         </div>
+
+        <!-- 세로 쇼츠(9:16) 하이라이트 카드 -->
+        <article class="shorts-feature reveal" aria-labelledby="shorts-title">
+          <div class="shorts-player">
+            <span class="shorts-flag">SHORTS · 30초</span>
+            <video controls preload="metadata" playsinline width="720" height="1280" poster="images/poster-story-shorts.jpg" aria-label="인사도 못 하던 아이, 몇 주 뒤 달라진 모습 — 30초 세로 스토리 쇼츠">
+              <source src="videos/story-shorts.mp4" type="video/mp4">
+              <p>이 브라우저에서는 영상을 재생할 수 없습니다. <a href="videos/story-shorts.mp4">스토리 쇼츠 내려받기</a></p>
+            </video>
+          </div>
+          <div class="shorts-body">
+            <span class="video-tag video-tag--gold">스토리 쇼츠 · 30초</span>
+            <h3 id="shorts-title">인사도 못 하던 아이,<br>몇 주 뒤 달라진 모습</h3>
+            <p class="shorts-lead">처음엔 인사 한마디도 못 하고 고개부터 숙이던 아이가, 태권도·유아체육·줄넘기와 등록회원 전용 무료 돌봄 속에서 조금씩 달라지는 30초 이야기입니다.</p>
+            <ol class="shorts-steps" aria-label="스토리 요약">
+              <li><strong>상황</strong><span>현관 앞에서 고개를 숙이고 엄마 뒤에 숨던 아이</span></li>
+              <li><strong>반전</strong><span>몇 주 뒤, 문 열기도 전에 큰 소리로 인사하며 들어와요</span></li>
+              <li><strong>성장</strong><span>태권도 예절·자신감, 유아체육·줄넘기, 등록회원 전용 무료 돌봄</span></li>
+              <li><strong>변화</strong><span>먼저 인사하는 재미에 푹 빠진, 당당해진 아이</span></li>
+            </ol>
+            <p class="shorts-note">* AI 실사 영상으로 제작한 <strong>연출된 스토리</strong>입니다. 아이는 뒷모습·측면 중심으로 담았습니다.</p>
+            <div class="shorts-cta">
+              <a class="btn btn-primary btn-sm" href="tel:031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담 031-559-1133</a>
+              <a class="btn btn-sms btn-sm" href="sms:010-2174-4142"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"/></svg>문자 상담 010-2174-4142</a>
+            </div>
+          </div>
+        </article>
 
         <p class="section-note reveal">
           <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>

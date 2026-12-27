@@ -59,6 +59,14 @@
   - 참고: 점심 도시락은 사전 신청자에 한해 제공(별도 비용), 간식 개별 지참, 외부활동 시 방수 장갑 준비, 개인 사정·단순 질병으로 인한 환불 불가
 - 특강 수강료와 오후 돌봄 이용료는 전화 또는 문자 상담으로 안내
 
+## 30초 스토리 쇼츠 (세로 9:16)
+
+- 제목: 인사도 못 하던 아이, 몇 주 뒤 달라진 모습
+- 내용: 인사 한마디도 못 하고 고개를 숙이던 아이가 태권도 예절·자신감, 유아체육·줄넘기, 등록회원 전용 무료 돌봄을 거치며 먼저 인사하는 아이로 달라지는 30초 이야기입니다. AI 실사 영상으로 만든 **연출된 스토리** 영상입니다.
+- 영상: https://hisports-promo-site.vercel.app/videos/story-shorts.mp4 (720×1280 · 32.7초)
+- 포스터: https://hisports-promo-site.vercel.app/images/poster-story-shorts.jpg
+- 보기: https://hisports-promo-site.vercel.app/#videos
+
 ## 차량(등·하원)
 
 - 센터 정규반: 차량 운행 시 매회 동승자 탑승을 보장합니다. 운행 노선·시간표는 전화 상담으로 안내
@@ -82,7 +90,7 @@
 - 홈페이지: https://hisports-promo-site.vercel.app/
 - 무료 돌봄·네 가지 이유: https://hisports-promo-site.vercel.app/#strengths
 - 공지사항(2027 겨울방학 특강 접수 안내): https://hisports-promo-site.vercel.app/#notice
-- 홍보 영상(1분 소개, 초·중·고등 & 성인 야구 회원 모집, 등록회원 전용 무료 돌봄 안내): https://hisports-promo-site.vercel.app/#videos
+- 홍보 영상(1분 소개, 초·중·고등 & 성인 야구 회원 모집, 등록회원 전용 무료 돌봄 안내, 30초 세로 스토리 쇼츠): https://hisports-promo-site.vercel.app/#videos
 - 종목 안내: https://hisports-promo-site.vercel.app/#programs
 - 전문 강사진(안희진 태권도 코치): https://hisports-promo-site.vercel.app/#coaches
 - 안전 셔틀: https://hisports-promo-site.vercel.app/#shuttle
