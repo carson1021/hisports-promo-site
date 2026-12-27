@@ -31,7 +31,7 @@
 | `images/taekwondal.jpg` | 태권달 — 검은 띠 태권도 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `taekwondal.webp` |
 | `images/shootdal.jpg` | 슛달 — 축구공을 든 풋살(축구) 마스코트, 1000×1000 정사각 흰 배경 (`슛달_태권달_A4.pdf` 내장 원화 추출) + `shootdal.webp` |
 | `images/homerundal.jpg` | 홈런달의 타격 준비 — 1000×1000 정사각 흰 배경 (홈런달 A4 PDF 내장 원화 추출, 카드 프레임에 맞춰 정사각 재구성) + `homerundal.webp` |
-| `images/logo-hi-navy.png` · `logo-hi-white.png` | 헤더용(네이비)·푸터용(화이트) HI 로고 + 파비콘(`favicon-hi.png`, `apple-touch-icon.png`) |
+| `images/logo-hi-black.png` · `logo-hi-white.png` | 공식 로고(HI + 스우시 + SPORTS CENTER, 투명 배경 1440×788) — 헤더·JSON-LD용 검은색(`#000000`) / 푸터용 흰색(`#FFFFFF`) + 파비콘(`favicon-hi.png` 192×192·`apple-touch-icon.png` 180×180 — 네이비 라운드 사각형에 흰색 공식 로고) |
 | `images/og-share-1200x630.jpg` | 카카오톡·SNS 공유 전용 이미지 — 1200×630 JPG (`og:image`·`twitter:image`) |
 | `images/poster-center-promo.jpg` | 홍보 영상 1(센터 1분 소개) 포스터 — 1280×720 |
 | `images/poster-baseball-promo.jpg` | 홍보 영상 2(초·중·고등 & 성인 야구 회원 모집 v2) 포스터 — 1280×720, v2 `frame_01_intro.png`에서 변환 |
