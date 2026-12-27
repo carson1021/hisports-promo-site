@@ -62,7 +62,7 @@
 ## 30초 스토리 쇼츠 (세로 9:16)
 
 - 제목: 인사도 못 하던 아이, 몇 주 뒤 달라진 모습
-- 내용: 인사 한마디도 못 하고 고개를 숙이던 아이가 태권도 예절·자신감, 유아체육·줄넘기, 등록회원 전용 무료 돌봄을 거치며 먼저 인사하는 아이로 달라지는 30초 이야기입니다. AI 실사 영상으로 만든 **연출된 스토리** 영상입니다.
+- 내용: 인사 한마디도 못 하고 고개를 숙이던 아이가 태권도 예절·자신감, 유아체육·줄넘기, 등록회원 전용 무료 돌봄을 거치며 먼저 인사하는 아이로 달라지는 30초 이야기입니다. **도입부(현관 앞 장면)만 AI 실사 연출이고, 센터 내부는 하이스포츠센터 공식 네이버 블로그(blog.naver.com/hisportscenter)의 실제 수업 사진**(태권도 인사·발차기, 유아체육 매트 활동, 트램펄린 점핑, 후프 활동)입니다.
 - 영상: https://hisports-promo-site.vercel.app/videos/story-shorts.mp4 (720×1280 · 32.7초)
 - 포스터: https://hisports-promo-site.vercel.app/images/poster-story-shorts.jpg
 - 보기: https://hisports-promo-site.vercel.app/#videos
