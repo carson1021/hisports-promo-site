@@ -59,6 +59,10 @@
       <image:loc>https://hisports-promo-site.vercel.app/images/coach-kim-mingu-portrait.jpg</image:loc>
       <image:title>김민구 코치 — 진접 하이스포츠센터 전문 강사진</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/coach-cho-gaeun-portrait.jpg</image:loc>
+      <image:title>조가은 보조코치 — 진접 하이스포츠센터 전문 강사진</image:title>
+    </image:image>
   </url>
 
 </urlset>
