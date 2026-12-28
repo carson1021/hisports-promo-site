@@ -101,6 +101,12 @@
         "@id": "https://hisports-promo-site.vercel.app/#coach-ahn-heejin",
         "name": "안희진",
         "jobTitle": "태권도 코치"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://hisports-promo-site.vercel.app/#coach-kim-mingu",
+        "name": "김민구",
+        "jobTitle": "유아체육·태권도 코치"
       }
     ],
     "sport": ["태권도", "풋살", "축구", "야구", "유아체육", "줄넘기", "학교체육"],
@@ -290,6 +296,40 @@
       "@type": "Organization",
       "name": "세계 스포츠위원회 기록위원회"
     }
+  }
+  </script>
+
+  <!-- ===== Schema.org 구조화 데이터 7: 전문 강사진 — 김민구 코치 (Google E-E-A-T) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://hisports-promo-site.vercel.app/#coach-kim-mingu",
+    "name": "김민구",
+    "alternateName": "김민구 코치",
+    "jobTitle": "유아체육·태권도 코치",
+    "description": "진접 하이스포츠센터 코치. 유아체육·유아축구·유아피구·태권도를 지도합니다. 주곡중학교·별내고등학교·동원대학교 졸업. 태권도 4단(국기원), 축구 지도자 KFA 'D' License(대한축구협회), 피구 지도자 3급·피구 심판 3급((사)대한피구연맹), 스포츠안전지도사(한국자격검정평가진흥원).",
+    "image": "https://hisports-promo-site.vercel.app/images/coach-kim-mingu-portrait.jpg",
+    "url": "https://hisports-promo-site.vercel.app/#coaches",
+    "worksFor": {
+      "@type": "SportsActivityLocation",
+      "@id": "https://hisports-promo-site.vercel.app/#center",
+      "name": "진접 하이스포츠센터 (하이유소년스포츠센터)",
+      "url": "https://hisports-promo-site.vercel.app/"
+    },
+    "alumniOf": [
+      { "@type": "MiddleSchool", "name": "주곡중학교" },
+      { "@type": "HighSchool", "name": "별내고등학교" },
+      { "@type": "CollegeOrUniversity", "name": "동원대학교" }
+    ],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "태권도 4단", "recognizedBy": { "@type": "Organization", "name": "국기원" } },
+      { "@type": "EducationalOccupationalCredential", "name": "축구 지도자 KFA 'D' License", "recognizedBy": { "@type": "Organization", "name": "대한축구협회" } },
+      { "@type": "EducationalOccupationalCredential", "name": "피구 지도자 3급", "recognizedBy": { "@type": "Organization", "name": "(사)대한피구연맹" } },
+      { "@type": "EducationalOccupationalCredential", "name": "피구 심판 3급", "recognizedBy": { "@type": "Organization", "name": "(사)대한피구연맹" } },
+      { "@type": "EducationalOccupationalCredential", "name": "스포츠안전지도사", "recognizedBy": { "@type": "Organization", "name": "한국자격검정평가진흥원" } }
+    ],
+    "knowsAbout": ["유아체육", "유아축구", "유아피구", "태권도"]
   }
   </script>
 
@@ -1231,12 +1271,19 @@
     .coaches .section-title { color: #fff; }
     .coaches .section-lead { color: rgba(255, 255, 255, .78); }
 
-    .coach-card {
+    .coach-grid {
       display: grid;
-      grid-template-columns: minmax(0, 330px) minmax(0, 1fr);
-      gap: 34px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
       align-items: stretch;
-      padding: 26px;
+    }
+
+    .coach-card {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      min-width: 0;
+      padding: 24px;
       border: 1px solid rgba(255, 255, 255, .16);
       border-radius: 30px;
       background: linear-gradient(165deg, rgba(255, 255, 255, .11), rgba(255, 255, 255, .035));
@@ -1304,7 +1351,7 @@
     .coach-origin:hover { background: #fff; border-color: #fff; color: var(--navy); }
     .coach-origin .icon { width: 16px; height: 16px; }
 
-    .coach-body { display: flex; flex-direction: column; min-width: 0; padding: 4px 4px 2px 0; }
+    .coach-body { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; padding: 4px 4px 2px 0; }
     .coach-role {
       display: inline-flex;
       align-items: center;
@@ -1338,6 +1385,17 @@
       line-height: 1.3;
     }
     .coach-chips .icon { width: 15px; height: 15px; }
+
+    .coach-quote {
+      margin-top: 14px;
+      padding: 2px 0 2px 14px;
+      border-left: 3px solid var(--gold);
+      font-size: .92rem;
+      font-weight: 600;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      color: rgba(255, 255, 255, .9);
+    }
 
     .coach-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
     .coach-group {
@@ -2103,7 +2161,8 @@
     @media (max-width: 1100px) {
       .main-nav a { padding: 9px 11px; font-size: .9rem; }
       .header-inner { gap: 8px; }
-      .coach-card { grid-template-columns: 1fr; gap: 22px; padding: 20px; }
+      .coach-grid { grid-template-columns: 1fr; }
+      .coach-card { gap: 22px; padding: 20px; }
       .coach-photo { max-width: 360px; width: 100%; margin-inline: auto; }
       .coach-body { padding: 0; }
     }
@@ -2160,7 +2219,7 @@
 
       .mascot-grid { grid-template-columns: 1fr 1fr; }
 
-      .coach-card { grid-template-columns: 1fr; gap: 22px; padding: 20px; }
+      .coach-card { gap: 22px; padding: 20px; }
       .coach-photo { max-width: 340px; width: 100%; margin-inline: auto; }
       .coach-body { padding: 0; }
 
@@ -2926,16 +2985,17 @@
     </section>
 
     <!-- =========================================================
-         전문 강사진 (Google E-E-A-T — 안희진 태권도 코치)
+         전문 강사진 (Google E-E-A-T — 안희진·김민구 코치)
          ========================================================= -->
     <section class="section coaches" id="coaches" aria-labelledby="coaches-title">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow eyebrow--gold">COACHES · 전문 강사진</p>
           <h2 class="section-title" id="coaches-title">전문 강사진</h2>
-          <p class="section-lead">아이들이 배우는 종목의 지도진을 소개합니다. 태권도 안희진 코치님의 학력·자격과 수상, 활동 경력을 확인해 보세요.</p>
+          <p class="section-lead">아이들이 배우는 종목의 지도진을 소개합니다. 태권도 안희진 코치와 유아체육·축구·피구·태권도를 지도하는 김민구 코치의 학력·자격과 경력을 확인해 보세요.</p>
         </div>
 
+        <div class="coach-grid">
         <article class="coach-card reveal" aria-labelledby="coach-ahn-name">
           <figure class="coach-photo">
             <div class="coach-photo-frame">
@@ -3004,6 +3064,72 @@
             </p>
           </div>
         </article>
+
+        <article class="coach-card reveal" aria-labelledby="coach-kim-name" style="--d:.08s">
+          <figure class="coach-photo">
+            <div class="coach-photo-frame">
+              <picture>
+                <source srcset="images/coach-kim-mingu-portrait.webp" type="image/webp">
+                <img src="images/coach-kim-mingu-portrait.jpg" width="600" height="750" loading="lazy" decoding="async" alt="검은색 HI 스포츠센터 재킷을 입고 팔짱을 낀 김민구 코치 — 진접 하이스포츠센터 전문 강사진">
+              </picture>
+              <span class="coach-badge"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>유아체육·구기·태권도 · 김민구 코치</span>
+            </div>
+            <a class="coach-origin" href="images/coach-kim-mingu-card.jpg" data-coach-modal-open data-coach-card="coach-kim-mingu-card" data-coach-card-w="1080" data-coach-card-h="1440" data-coach-modal-title="김민구 코치 · 프로필 원본" data-coach-modal-alt="김민구 코치 프로필 카드 — 학력, 보유 자격 5종" aria-controls="coach-modal">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>프로필 원본 보기
+            </a>
+          </figure>
+
+          <div class="coach-body">
+            <p class="coach-role">KIDS SPORTS · 유아체육·구기·태권도 코치</p>
+            <h3 class="coach-name" id="coach-kim-name">김민구<small>코치</small></h3>
+
+            <ul class="coach-chips" aria-label="김민구 코치 핵심 이력">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>진접 주곡중 출신</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg>태권도 4단</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>스포츠안전지도사</li>
+            </ul>
+
+            <p class="coach-quote">진접 주곡중 출신 선배 코치로서, 아이들의 눈높이에서 안전하고 즐거운 유아체육·구기·태권도 수업을 함께합니다.</p>
+
+            <div class="coach-groups">
+              <section class="coach-group" aria-labelledby="coach-kim-edu">
+                <h4 id="coach-kim-edu"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>학력</h4>
+                <ul>
+                  <li>주곡중학교 졸업</li>
+                  <li>별내고등학교 졸업</li>
+                  <li>동원대학교 졸업</li>
+                </ul>
+              </section>
+
+              <section class="coach-group" aria-labelledby="coach-kim-cert">
+                <h4 id="coach-kim-cert"><svg class="icon" aria-hidden="true"><use href="#i-belt"/></svg>보유 자격</h4>
+                <ul>
+                  <li>태권도 4단 — 국기원</li>
+                  <li>축구 지도자 KFA 'D' License — 대한축구협회</li>
+                  <li>피구 지도자 3급 — (사)대한피구연맹</li>
+                  <li>피구 심판 3급 — (사)대한피구연맹</li>
+                  <li>스포츠안전지도사 — 한국자격검정평가진흥원(주무부처 문화체육관광부)</li>
+                </ul>
+              </section>
+
+              <section class="coach-group coach-group--wide" aria-labelledby="coach-kim-fields">
+                <h4 id="coach-kim-fields"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>담당 분야</h4>
+                <ul>
+                  <li>유아체육</li>
+                  <li>유아축구</li>
+                  <li>유아피구</li>
+                  <li>태권도</li>
+                </ul>
+              </section>
+            </div>
+
+            <p class="coach-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+              <span>※ 유아체육·유아축구·유아피구·태권도 수업을 담당합니다.</span>
+            </p>
+          </div>
+        </article>
+        </div>
       </div>
     </section>
 
@@ -3538,12 +3664,48 @@
         if (lastCoachTrigger && typeof lastCoachTrigger.focus === 'function') lastCoachTrigger.focus();
       };
       if (coachModal) {
+        var coachModalTitle = coachModal.querySelector('#coach-modal-title');
+        var coachModalRaw = coachModal.querySelector('.coach-modal-raw');
+        var coachModalSource = coachModal.querySelector('.coach-modal-scroll source');
+        var coachModalImg = coachModal.querySelector('.coach-modal-scroll img');
+        var coachModalDefaults = (coachModalTitle && coachModalRaw && coachModalSource && coachModalImg) ? {
+          title: coachModalTitle.textContent,
+          rawHref: coachModalRaw.getAttribute('href'),
+          webp: coachModalSource.getAttribute('srcset'),
+          src: coachModalImg.getAttribute('src'),
+          alt: coachModalImg.getAttribute('alt'),
+          w: coachModalImg.getAttribute('width'),
+          h: coachModalImg.getAttribute('height')
+        } : null;
+        var setCoachModalContent = function (opener) {
+          if (!coachModalDefaults) return;
+          var card = opener.getAttribute('data-coach-card');
+          var d = coachModalDefaults;
+          if (card) {
+            coachModalTitle.textContent = opener.getAttribute('data-coach-modal-title') || d.title;
+            coachModalRaw.setAttribute('href', 'images/' + card + '.jpg');
+            coachModalSource.setAttribute('srcset', 'images/' + card + '.webp');
+            coachModalImg.setAttribute('src', 'images/' + card + '.jpg');
+            coachModalImg.setAttribute('alt', opener.getAttribute('data-coach-modal-alt') || d.alt);
+            coachModalImg.setAttribute('width', opener.getAttribute('data-coach-card-w') || d.w);
+            coachModalImg.setAttribute('height', opener.getAttribute('data-coach-card-h') || d.h);
+          } else {
+            coachModalTitle.textContent = d.title;
+            coachModalRaw.setAttribute('href', d.rawHref);
+            coachModalSource.setAttribute('srcset', d.webp);
+            coachModalImg.setAttribute('src', d.src);
+            coachModalImg.setAttribute('alt', d.alt);
+            coachModalImg.setAttribute('width', d.w);
+            coachModalImg.setAttribute('height', d.h);
+          }
+        };
         document.addEventListener('click', function (e) {
           var opener = e.target && e.target.closest ? e.target.closest('[data-coach-modal-open]') : null;
           if (opener) {
             if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
             e.preventDefault();
             lastCoachTrigger = opener;
+            setCoachModalContent(opener);
             coachModal.hidden = false;
             document.body.classList.add('modal-open');
             var coachCloseBtn = coachModal.querySelector('.coach-modal-close');

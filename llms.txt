@@ -35,6 +35,12 @@
   - 수상 경력: 경민대학교 총장배 1위 · 한국체육대학교 총장배 2위 · 세계 태권도한마당 종합 4위 · 용인대학교 월례대회 개인 1위·단체 1위 · K-classic 네추럴서울 피규어 체급 1위 · NABBA NF 피규어 3위 · 전국 태권도대회 다수 입상
   - 주요 활동 및 경력: 전) 한국대학태권도연맹 국가대표 시범단원 · 전) NOLJA시범단원 · 전) 미국 버지니아주 드래곤용인 Master · 전) 호주 프로디지마샬아츠 Master · 전) 여성전용 핏걸 트레이너 Trainer · 전) 여성전용 레이디짐 Trainer · 전) 플리스짐 Trainer · 전) 경희대 하안태권도장·경희대 진무태권도장·용인대 차오름태권도장 메인사범 · 태사모 전국대회 개막식 초청시범 · 인천아시아 유소년 축구페스티벌 개막식공연 · 제3야전군 시범단 외국인초청 시범 · 중국선양파견 시범 · 태권도 퍼포먼스 '우드랜드' 공연
   - 프로필 원본 이미지: https://hisports-promo-site.vercel.app/images/coach-ahn-heejin-card.jpg
+- **김민구 — 유아체육·태권도 코치** (진접 하이스포츠센터)
+  - 지도 분야: 유아체육 · 유아축구 · 유아피구 · 태권도
+  - 학력: 주곡중학교 졸업 · 별내고등학교 졸업 · 동원대학교 졸업
+  - 보유 자격: 태권도 4단(국기원) · 축구 지도자 KFA 'D' License(대한축구협회) · 피구 지도자 3급((사)대한피구연맹) · 피구 심판 3급((사)대한피구연맹) · 스포츠안전지도사(한국자격검정평가진흥원 · 주무부처 문화체육관광부)
+  - 소개: 진접 주곡중 출신 선배 코치로서, 아이들의 눈높이에서 안전하고 즐거운 유아체육·구기·태권도 수업을 함께합니다.
+  - 프로필 원본 이미지: https://hisports-promo-site.vercel.app/images/coach-kim-mingu-card.jpg
 - 종목별 다른 지도진 프로필도 순차적으로 업데이트할 예정입니다.
 
 ## 무료 돌봄 (등록회원 전용)
@@ -84,7 +90,7 @@
 - 공지사항(2027 겨울방학 특강 접수 안내): https://hisports-promo-site.vercel.app/#notice
 - 홍보 영상(1분 소개, 초·중·고등 & 성인 야구 회원 모집, 등록회원 전용 무료 돌봄 안내): https://hisports-promo-site.vercel.app/#videos
 - 종목 안내: https://hisports-promo-site.vercel.app/#programs
-- 전문 강사진(안희진 태권도 코치): https://hisports-promo-site.vercel.app/#coaches
+- 전문 강사진(안희진 태권도 코치 · 김민구 코치): https://hisports-promo-site.vercel.app/#coaches
 - 안전 셔틀: https://hisports-promo-site.vercel.app/#shuttle
 - 오시는 길: https://hisports-promo-site.vercel.app/#location
 - 네이버 블로그: https://blog.naver.com/hisportscenter

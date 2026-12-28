@@ -22,7 +22,7 @@
 |---|---|
 | `index.html` | 홈페이지 본체 (HTML + CSS + 최소 JS 인라인, 반응형·모바일 우선) |
 | `robots.txt` | 검색 크롤링 허용 + 사이트맵 위치 |
-| `sitemap.xml` | 사이트맵 (이미지 11장 포함) |
+| `sitemap.xml` | 사이트맵 (이미지 12장 포함) |
 | `README.md` | 이 문서 |
 | `images/hero-banner.png` | 대표 배너 (원본) + `hero-banner.webp` (최적화) |
 | `images/haidal-trio.png` | 하이달 삼총사 (원본) + `haidal-trio.webp` |
@@ -38,6 +38,8 @@
 | `images/poster-care-promo.jpg` | 홍보 영상 3(등록회원 전용 무료 돌봄 안내) 포스터 — 1280×720 (`documents/hisports-care-video/slides/s2_care.png`에서 변환) |
 | `images/coach-ahn-heejin-portrait.jpg` · `.webp` | 안희진 태권도 코치 프로필 사진 — 600×750(4:5), 프로필 카드 오른쪽 위 웃는 사진을 크롭·2배 업스케일 (`documents/hisports-coaches/안희진_태권도_코치_프로필.png` 원본) |
 | `images/coach-ahn-heejin-card.jpg` · `.webp` | 안희진 태권도 코치 프로필 카드 원본 — 800×1130, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 |
+| `images/coach-kim-mingu-portrait.jpg` · `.webp` | 김민구 코치 프로필 사진 — 600×750(4:5), 2026-12-28 카카오톡 원본 사진(`1955×1714`)에서 크롭 (`documents/hisports-coaches/김민구_코치_프로필.png` 원본 카드와 같은 사진) |
+| `images/coach-kim-mingu-card.jpg` · `.webp` | 김민구 코치 프로필 카드 최종본 — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/김민구_코치_프로필.png`) |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
 | `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.2MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
 | `videos/care-promo.mp4` | 등록회원 전용 무료 돌봄 안내 영상 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 57.20초 · 약 3.9MB (원본 1080p: `documents/hisports-care-video/`) |
@@ -124,7 +126,7 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 | 종목·대상 | 유아체육 · 줄넘기 · 태권도 · 풋살(축구) · 야구 / 유치·초·중·고 (유아체육·줄넘기 집중 강조) |
 | 안전 셔틀 | 매회 동승자 탑승 보장 (노선·시간표는 전화 상담 안내) |
 | 무료 돌봄 | 맞벌이 가정의 돌봄 걱정을 덜어 드리기 위한 **하이스포츠센터 등록회원 전용 무료 돌봄** 운영 — 세부 시간·이용 방법은 전화(031-559-1133)·문자(010-2174-4142) 상담 (`#strengths` 04 카드 · `#videos` 3번째 영상) |
-| 전문 강사진 (`#coaches`) | **안희진 태권도 코치** — 학력·자격, 수상 경력, 주요 활동 및 경력은 코치님 프로필 카드(원본 이미지)에 적힌 내용을 그대로 옮겼습니다. 「프로필 원본 보기」로 원본 카드 이미지를 모달(`#coach-modal`)로 볼 수 있고, JSON-LD `Person`(`#coach-ahn-heejin`) 으로 구조화했습니다. (종목별 다른 지도진 프로필은 순차 업데이트 예정 안내문 포함) |
+| 전문 강사진 (`#coaches`) | **안희진 태권도 코치 · 김민구 코치** — 2열 카드(`.coach-grid`, ≤1100px 1열). 안희진: 학력·자격, 수상 경력, 주요 활동 및 경력은 코치님 프로필 카드(원본 이미지)에 적힌 내용을 그대로 옮겼습니다. 김민구: 2026-12-28 확정 사실만 기재 — 담당 분야 유아체육·유아축구·유아피구·태권도 / 학력 주곡중학교·별내고등학교·동원대학교 졸업 / 자격 5종(태권도 4단·KFA 'D' License·피구 지도자 3급·피구 심판 3급·스포츠안전지도사) / 한 줄 소개. 생년월일·자격 등록번호·학과는 넣지 않았습니다. 「프로필 원본 보기」로 각 코치의 원본 카드 이미지를 모달(`#coach-modal`)로 볼 수 있고, JSON-LD `Person`(`#coach-ahn-heejin`·`#coach-kim-mingu`) 으로 구조화했습니다. (종목별 다른 지도진 프로필은 순차 업데이트 예정 안내문 포함) |
 | 연결 링크 | 네이버 블로그 `https://blog.naver.com/hisportscenter` |
 
-**의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·안희진 코치 외 다른 지도진 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 아직 확정 전인 할인 문구는 넣지 않았습니다.)
+**의도적으로 넣지 않은 것**: 수강료 금액·정확한 시간표·안희진·김민구 코치 외 다른 지도진 이름·학부모 후기·체험수업 여부·주차 정보 등 확인되지 않은 내용은 일절 넣지 않았습니다. 해당 문의는 모두 "전화 상담 또는 네이버 블로그 최신 공지"로 안내합니다. (겨울방학 특강 공지는 네이버 블로그 원문에 적힌 일정·내용만 반영했고, 아직 확정 전인 할인 문구는 넣지 않았습니다.)
