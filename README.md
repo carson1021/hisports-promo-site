@@ -39,7 +39,7 @@
 | `images/coach-ahn-heejin-portrait.jpg` · `.webp` | 안희진 태권도 코치 프로필 사진 — 600×750(4:5), 프로필 카드 오른쪽 위 웃는 사진을 크롭·2배 업스케일 (`documents/hisports-coaches/안희진_태권도_코치_프로필.png` 원본) |
 | `images/coach-ahn-heejin-card.jpg` · `.webp` | 안희진 태권도 코치 프로필 카드 원본 — 800×1130, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 |
 | `images/coach-kim-mingu-portrait.jpg` · `.webp` | 김민구 코치 프로필 사진 — 600×750(4:5), 2026-12-28 카카오톡 원본 사진(`1955×1714`)에서 크롭 (`documents/hisports-coaches/김민구_코치_프로필.png` 원본 카드와 같은 사진) |
-| `images/coach-kim-mingu-card.jpg` · `.webp` | 김민구 코치 프로필 카드 최종본 — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/김민구_코치_프로필.png`) |
+| `images/coach-kim-mingu-card.jpg` · `.webp` | 김민구 코치 프로필 카드 최종본(시안 B · 딥네이비/군청색) — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/김민구_코치_프로필.png`) |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
 | `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.2MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
 | `videos/care-promo.mp4` | 등록회원 전용 무료 돌봄 안내 영상 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 57.20초 · 약 3.9MB (원본 1080p: `documents/hisports-care-video/`) |
