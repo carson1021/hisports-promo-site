@@ -94,5 +94,6 @@
 - 안전 셔틀: https://hisports-promo-site.vercel.app/#shuttle
 - 오시는 길: https://hisports-promo-site.vercel.app/#location
 - 네이버 블로그: https://blog.naver.com/hisportscenter
+- 유튜브 공식 채널(하이스포츠센터 · @하이스포츠센터): https://www.youtube.com/channel/UCPuQYHgLr3Czqr_4dhdrDxw
 - 사이트맵: https://hisports-promo-site.vercel.app/sitemap.xml
 - robots.txt: https://hisports-promo-site.vercel.app/robots.txt
