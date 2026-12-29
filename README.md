@@ -42,8 +42,8 @@
 | `images/coach-kim-mingu-card.jpg` · `.webp` | 김민구 코치 프로필 카드 최종본(시안 B · 딥네이비/군청색) — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/김민구_코치_프로필.png`) |
 | `images/coach-cho-gaeun-portrait.jpg` · `.webp` | 조가은 보조코치 프로필 사진 — 600×750(4:5), 2026-12-28 카카오톡 원본 사진(`2048×1407`) 좌표 `(1200,260)~(2000,1260)` 크롭 (`documents/hisports-coaches/조가은_보조코치_프로필.png` 카드와 같은 사진) |
 | `images/coach-cho-gaeun-card.jpg` · `.webp` | 조가은 보조코치 프로필 카드 최종본(딥네이비) — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/조가은_보조코치_프로필.png`) |
-| `images/coach-lee-jaewon-portrait.jpg` · `.webp` | 이재원 코치 프로필 사진 — 600×750(4:5), 2026-12-29 카카오톡 원본 사진(`1536×2048`, `…_05`) 좌표 `(680,720)~(1420,1645)` 크롭 (`documents/hisports-coaches/이재원_코치_프로필.png` 카드와 같은 사진) |
-| `images/coach-lee-jaewon-card.jpg` · `.webp` | 이재원 코치 프로필 카드 최종본(딥네이비) — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/이재원_코치_프로필.png`) |
+| `images/coach-lee-jaewon-portrait.jpg` · `.webp` | 이재원 코치 프로필 사진 — 600×750(4:5), 2026-12-29 사진 교체(모자 벗은 컷, 카카오톡 원본 `1536×2048`, `…161603894_01`) 좌표 `(690,560)~(1460,1522)` 크롭 (`documents/hisports-coaches/이재원_코치_프로필.png` 카드와 같은 사진) |
+| `images/coach-lee-jaewon-card.jpg` · `.webp` | 이재원 코치 프로필 카드 최종본(딥네이비, 2026-12-29 사진 교체·`남양주 금곡고등학교 야구단` 표기 반영) — 1080×1440, `#coaches` 「프로필 원본 보기」 라이트박스(`#coach-modal`)용 (`documents/hisports-coaches/이재원_코치_프로필.png`) |
 | `videos/center-promo.mp4` | 진접 하이스포츠센터 1분 소개 영상 — 1280×720 · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k · 60.77초 · 약 4.0MB |
 | `videos/baseball-promo.mp4` | 초·중·고등 & 성인 야구 회원 모집 영상 v2 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 60.83초 · 약 4.2MB (원본 1080p: `documents/hisports-baseball-video-v2/`) |
 | `videos/care-promo.mp4` | 등록회원 전용 무료 돌봄 안내 영상 — 1280×720 · 30fps · H.264 High/yuv420p · CRF 31 · +faststart · AAC 128k/48kHz · 57.20초 · 약 3.9MB (원본 1080p: `documents/hisports-care-video/`) |
