@@ -8,7 +8,7 @@
 
   <url>
     <loc>https://hisports-promo-site.vercel.app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -62,6 +62,10 @@
     <image:image>
       <image:loc>https://hisports-promo-site.vercel.app/images/coach-cho-gaeun-portrait.jpg</image:loc>
       <image:title>조가은 보조코치 — 진접 하이스포츠센터 전문 강사진</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hisports-promo-site.vercel.app/images/coach-lee-jaewon-portrait.jpg</image:loc>
+      <image:title>이재원 코치 — 진접 하이스포츠센터 전문 강사진</image:title>
     </image:image>
   </url>
 

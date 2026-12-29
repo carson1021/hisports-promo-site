@@ -114,6 +114,12 @@
         "@id": "https://hisports-promo-site.vercel.app/#coach-cho-gaeun",
         "name": "조가은",
         "jobTitle": "보조코치"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://hisports-promo-site.vercel.app/#coach-lee-jaewon",
+        "name": "이재원",
+        "jobTitle": "야구·축구 지도자"
       }
     ],
     "sport": ["태권도", "풋살", "축구", "야구", "유아체육", "줄넘기", "학교체육"],
@@ -364,6 +370,36 @@
       { "@type": "CollegeOrUniversity", "name": "대진대학교 스포츠건강과학과" }
     ],
     "knowsAbout": ["수업 보조", "안전 관리", "아이 케어"]
+  }
+  </script>
+
+  <!-- ===== Schema.org 구조화 데이터 9: 전문 강사진 — 이재원 코치 (Google E-E-A-T) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://hisports-promo-site.vercel.app/#coach-lee-jaewon",
+    "name": "이재원",
+    "alternateName": "이재원 코치",
+    "jobTitle": "야구·축구 지도자",
+    "description": "진접 하이스포츠센터 야구·축구 지도자. 인천 청라 리틀야구단·율곡중학교 야구부·금곡고등학교 야구단 경력을 바탕으로 현) 남양주 이글스 야구단 코치로 지도합니다. 사단법인 대한축구협회 KFA 'D' License(2025. 10. 13. 발급) 보유.",
+    "image": "https://hisports-promo-site.vercel.app/images/coach-lee-jaewon-portrait.jpg",
+    "url": "https://hisports-promo-site.vercel.app/#coaches",
+    "worksFor": {
+      "@type": "SportsActivityLocation",
+      "@id": "https://hisports-promo-site.vercel.app/#center",
+      "name": "진접 하이스포츠센터 (하이유소년스포츠센터)",
+      "url": "https://hisports-promo-site.vercel.app/"
+    },
+    "memberOf": {
+      "@type": "SportsTeam",
+      "name": "남양주 이글스 야구단",
+      "sport": "야구"
+    },
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "축구 지도자 KFA 'D' License", "recognizedBy": { "@type": "Organization", "name": "사단법인 대한축구협회" } }
+    ],
+    "knowsAbout": ["야구", "축구"]
   }
   </script>
 
@@ -1374,7 +1410,7 @@
 
     .coach-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 20px;
       align-items: stretch;
     }
@@ -1391,7 +1427,7 @@
       box-shadow: 0 30px 64px rgba(0, 0, 0, .30);
     }
 
-    .coach-photo { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+    .coach-photo { display: flex; flex-direction: column; gap: 14px; min-width: 0; max-width: 420px; width: 100%; margin-inline: auto; }
     .coach-photo-frame {
       position: relative;
       display: block;
@@ -3104,14 +3140,14 @@
     </section>
 
     <!-- =========================================================
-         전문 강사진 (Google E-E-A-T — 안희진·김민구 코치·조가은 보조코치)
+         전문 강사진 (Google E-E-A-T — 안희진·김민구 코치·조가은 보조코치·이재원 코치)
          ========================================================= -->
     <section class="section coaches" id="coaches" aria-labelledby="coaches-title">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow eyebrow--gold">COACHES · 전문 강사진</p>
           <h2 class="section-title" id="coaches-title">전문 강사진</h2>
-          <p class="section-lead">아이들이 배우는 종목의 지도진을 소개합니다. 태권도 안희진 코치, 유아체육·구기·태권도를 지도하는 김민구 코치, 수업 보조와 안전 관리를 맡은 조가은 보조코치의 학력·자격과 경력을 확인해 보세요.</p>
+          <p class="section-lead">아이들이 배우는 종목의 지도진을 소개합니다. 태권도 안희진 코치, 유아체육·구기·태권도를 지도하는 김민구 코치, 수업 보조와 안전 관리를 맡은 조가은 보조코치, 야구·축구를 지도하는 이재원 코치의 학력·자격과 경력을 확인해 보세요.</p>
           <p class="coach-local"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span>남양주 지역 인재와 함께 아이들을 키웁니다 — 주곡중·별내고 출신 김민구 코치, 오남중·광동고 출신 조가은 보조코치와 함께하는 전문 강사진.</span></p>
         </div>
 
@@ -3297,6 +3333,65 @@
             <p class="coach-note">
               <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
               <span>※ 보조코치로서 수업 보조 · 안전 관리와 아이 케어로 즐거운 수업 분위기를 돕습니다.</span>
+            </p>
+          </div>
+        </article>
+
+        <article class="coach-card reveal" aria-labelledby="coach-lee-name" style="--d:.24s">
+          <figure class="coach-photo">
+            <div class="coach-photo-frame">
+              <picture>
+                <source srcset="images/coach-lee-jaewon-portrait.webp" type="image/webp">
+                <img src="images/coach-lee-jaewon-portrait.jpg" width="600" height="750" loading="lazy" decoding="async" alt="야구 글러브를 들고 서 있는 이재원 코치 — 진접 하이스포츠센터 전문 강사진">
+              </picture>
+              <span class="coach-badge"><svg class="icon" aria-hidden="true"><use href="#i-baseball"/></svg>야구·축구 · 이재원 코치</span>
+            </div>
+            <a class="coach-origin" href="images/coach-lee-jaewon-card.jpg" data-coach-modal-open data-coach-card="coach-lee-jaewon-card" data-coach-card-w="1080" data-coach-card-h="1440" data-coach-modal-title="이재원 코치 · 프로필 원본" data-coach-modal-alt="이재원 코치 프로필 카드 — 선수·지도 경력, 보유 자격" aria-controls="coach-modal">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>프로필 원본 보기
+            </a>
+          </figure>
+
+          <div class="coach-body">
+            <p class="coach-role">BASEBALL · SOCCER · 야구·축구 지도자</p>
+            <h3 class="coach-name" id="coach-lee-name">이재원<small>코치</small></h3>
+
+            <ul class="coach-chips" aria-label="이재원 코치 핵심 이력">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>현) 남양주 이글스 야구단 코치</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>KFA 'D' License</li>
+            </ul>
+
+            <p class="coach-quote">야구와 축구를 지도하는 이재원 코치입니다. 인천 청라 리틀야구단·율곡중학교 야구부·금곡고등학교 야구단 경력을 바탕으로 현) 남양주 이글스 야구단 코치로 지도합니다.</p>
+
+            <div class="coach-groups">
+              <section class="coach-group" aria-labelledby="coach-lee-career">
+                <h4 id="coach-lee-career"><svg class="icon" aria-hidden="true"><use href="#i-baseball"/></svg>선수 · 지도 경력</h4>
+                <ul>
+                  <li>인천 청라 리틀야구단</li>
+                  <li>율곡중학교 야구부</li>
+                  <li>금곡고등학교 야구단</li>
+                  <li>현) 남양주 이글스 야구단 코치</li>
+                </ul>
+              </section>
+
+              <section class="coach-group" aria-labelledby="coach-lee-cert">
+                <h4 id="coach-lee-cert"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg>보유 자격</h4>
+                <ul>
+                  <li>축구 지도자 KFA 'D' License — 사단법인 대한축구협회 (2025. 10. 13. 발급)</li>
+                </ul>
+              </section>
+
+              <section class="coach-group coach-group--wide" aria-labelledby="coach-lee-fields">
+                <h4 id="coach-lee-fields"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>지도 종목</h4>
+                <ul>
+                  <li>야구</li>
+                  <li>축구</li>
+                </ul>
+              </section>
+            </div>
+
+            <p class="coach-note">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+              <span>※ 야구·축구 종목을 지도하며, 현) 남양주 이글스 야구단 코치로 활동하고 있습니다.</span>
             </p>
           </div>
         </article>
