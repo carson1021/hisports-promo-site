@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5SWVWZL9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <!--
   진접 하이스포츠센터 (하이유소년스포츠센터) 홍보 홈페이지 — 단일 페이지
   ────────────────────────────────────────────────────────────────
@@ -3986,6 +3993,49 @@
           if (e.key === 'Escape' && !coachModal.hidden) closeCoachModal();
         });
       }
+
+      /* Google 태그(GTM-5SWVWZL9) — 전화·문자·카톡·지도·유튜브·상담 클릭 이벤트(contact_click) */
+      try {
+        document.addEventListener('click', function (e) {
+          if (typeof window.gtag !== 'function') return;
+          var el = e.target && e.target.closest ? e.target.closest('a[href], button, [data-copy-phone]') : null;
+          if (!el) return;
+          var href = el.getAttribute ? (el.getAttribute('href') || '') : '';
+          var method = '';
+          var label = '';
+          if (href.indexOf('tel:') === 0) {
+            method = 'phone';
+            label = href.slice(4).replace(/\s+/g, '');
+          } else if (href.indexOf('sms:') === 0) {
+            method = 'sms';
+            label = href.slice(4).replace(/\s+/g, '');
+          } else if (el.hasAttribute && el.hasAttribute('data-copy-phone')) {
+            method = 'kakao_copy';
+            label = el.getAttribute('data-copy-phone') || 'kakao_number';
+          } else if (href.indexOf('open.kakao.com') !== -1) {
+            method = 'kakao';
+            label = 'open_kakao';
+          } else if (href.indexOf('youtube.com') !== -1 || href.indexOf('youtu.be') !== -1) {
+            method = 'youtube';
+            label = 'youtube_channel';
+          } else if (href.indexOf('map.kakao.com') !== -1) {
+            method = 'map';
+            label = 'kakao_map';
+          } else if (href.indexOf('map.naver.com') !== -1) {
+            method = 'map';
+            label = 'naver_map';
+          } else if (href.indexOf('google.com/maps') !== -1) {
+            method = 'map';
+            label = 'google_map';
+          } else {
+            var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+            if (text.indexOf('상담') === -1 && text.indexOf('문의') === -1) return;
+            method = 'inquiry';
+            label = text.slice(0, 40);
+          }
+          window.gtag('event', 'contact_click', { method: method, label: label });
+        });
+      } catch (err) {}
     })();
   </script>
 </body>
