@@ -117,6 +117,23 @@ Netlify Drop(https://app.netlify.com/drop)에 이 폴더를 통째로 끌어다 
 - **Google 비즈니스 프로필(구글 지도)** 에 `진접 하이스포츠센터`, 주소 `경기도 남양주시 진접읍 주곡로 129`, 전화 `031-559-1133`, 영업시간 `월~금 13:00~21:00`을 등록하면 구글 검색·지도 상단에 바로 노출됩니다.
 - 네이버 검색은 네이버 블로그(`https://blog.naver.com/hisportscenter`)와 네이버 플레이스가 중심입니다. 이 홈페이지는 블로그와 서로 링크로 이어져 있습니다.
 
+## 4-1. 종목별 독립 페이지 5개 (2026-12-31 추가)
+
+검색 유입을 위해 종목별 전용 URL·제목·설명·FAQ를 가진 정적 페이지 5개를 추가했습니다. 메인 `index.html`의 종목 카드·집중 운영 카드·푸터에서 `자세히 보기 →`로 연결되고, `sitemap.xml`에도 함께 등록됩니다.
+
+| URL | 페이지 | 파일 |
+|---|---|---|
+| https://hisports-promo-site.vercel.app/programs/kids/ | 남양주 진접 유아체육 | `programs/kids/index.html` |
+| https://hisports-promo-site.vercel.app/programs/jumprope/ | 남양주 진접 음악줄넘기 | `programs/jumprope/index.html` |
+| https://hisports-promo-site.vercel.app/programs/taekwondo/ | 남양주 진접 태권도 | `programs/taekwondo/index.html` |
+| https://hisports-promo-site.vercel.app/programs/futsal/ | 남양주 진접 풋살 | `programs/futsal/index.html` |
+| https://hisports-promo-site.vercel.app/programs/baseball/ | 남양주 진접 야구 | `programs/baseball/index.html` |
+
+- 공통 스타일: `programs/program.css` (메인과 동일한 디자인 토큰·헤더·푸터·버튼·FAQ, 종목별 포인트 컬러는 `body` 인라인 변수 `--prog`).
+- 공통 요소: 공식 v2 로고(헤더 `logo-hi-header.png`·푸터 `logo-hi-footer.png`, 높이만 지정 `width: auto; object-fit: contain`), 네이비 히어로 배너(`hero-banner-navy`), 종목 5개 빠른 전환 네비게이션, 빨간 유튜브 아이콘, GA4(`GTM-5SWVWZL9`) + `contact_click` 클릭 위임 리스너, 모바일 하단 고정 CTA.
+- 페이지별 JSON-LD: `Course`(provider `SportsActivityLocation`) · `FAQPage` · `BreadcrumbList` — 확인된 사실만 반영, 수강료·시간표 금액은 넣지 않고 모두 전화 상담 안내.
+- 종목별 페이지의 이미지 경로는 `../../images/...`, 영상은 `../../videos/baseball-promo.mp4`(야구 페이지) 상대 경로입니다.
+
 ## 5. 페이지에 담긴 사실 정보 (검증된 내용만)
 
 | 항목 | 내용 |

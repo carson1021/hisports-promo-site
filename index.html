@@ -1303,6 +1303,31 @@
     .card-link .icon { width: 16px; height: 16px; transition: transform .2s ease; }
     .card-link:hover .icon { transform: translateX(3px); }
 
+    /* 2026-12-31: 종목별 독립 페이지로 가는 「자세히 보기」 링크 */
+    .card-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; }
+    .card-links .card-link { margin-top: 0; }
+    .card-link--more {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft, #FDECEC);
+      color: var(--accent-ink, var(--red-dark));
+    }
+    .card-link--tel { gap: 4px; font-size: .86rem; font-weight: 700; color: var(--muted); }
+    .card-link--tel:hover { color: var(--red); }
+    .pf-link { margin-top: 10px; font-size: .86rem; }
+    .footer-programs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .footer-programs a {
+      display: inline-flex;
+      padding: 6px 12px;
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 999px;
+      font-size: .84rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, .85);
+      transition: background-color .18s ease, color .18s ease;
+    }
+    .footer-programs a:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+
     .program-card--tkd    { --accent: #D9262E; --accent-soft: #FDECEC; --accent-ink: #B71C24; }
     .program-card--futsal { --accent: #1E8E5A; --accent-soft: #E3F5EC; --accent-ink: #146B44; }
     .program-card--baseball { --accent: #F5B700; --accent-soft: #FFF5D1; --accent-ink: #8A6808; }
@@ -3131,7 +3156,10 @@
             <span class="program-en">Taekwondo</span>
             <h3>태권도</h3>
             <p>바른 자세와 예절, 기초 체력을 함께 키우는 태권도. 성장기 아이의 몸과 마음을 단단하게 만들어 줍니다.</p>
-            <a class="card-link" href="tel:031-559-1133" aria-label="태권도 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <div class="card-links">
+              <a class="card-link card-link--more" href="programs/taekwondo/" aria-label="진접 태권도 페이지 자세히 보기">자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="card-link card-link--tel" href="tel:031-559-1133" aria-label="태권도 전화 상담 031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            </div>
           </article>
 
           <article class="program-card program-card--futsal reveal" style="--d:.09s">
@@ -3139,7 +3167,10 @@
             <span class="program-en">Futsal · Soccer</span>
             <h3>풋살(축구)</h3>
             <p>날씨와 미세먼지 걱정 없이 실내에서 즐기는 풋살(축구). 공 다루기 기본기와 팀워크를 함께 길러 줍니다.</p>
-            <a class="card-link" href="tel:031-559-1133" aria-label="풋살 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <div class="card-links">
+              <a class="card-link card-link--more" href="programs/futsal/" aria-label="진접 풋살 페이지 자세히 보기">자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="card-link card-link--tel" href="tel:031-559-1133" aria-label="풋살 전화 상담 031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            </div>
           </article>
 
           <article class="program-card program-card--baseball reveal" style="--d:.14s">
@@ -3147,7 +3178,10 @@
             <span class="program-en">Baseball</span>
             <h3>야구</h3>
             <p>사계절 쾌적한 실내 야구장에서 타격·수비·송구 기본기부터 팀 플레이까지. 초·중·고등 야구반은 물론 성인 야구반 문의도 환영합니다.</p>
-            <a class="card-link" href="tel:031-559-1133" aria-label="야구 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <div class="card-links">
+              <a class="card-link card-link--more" href="programs/baseball/" aria-label="진접 야구 페이지 자세히 보기">자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="card-link card-link--tel" href="tel:031-559-1133" aria-label="야구 전화 상담 031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            </div>
           </article>
 
           <article class="program-card program-card--kids reveal" style="--d:.19s">
@@ -3156,7 +3190,10 @@
             <span class="program-en">Kids P.E. · Jump Rope</span>
             <h3>유아체육 · 학교체육</h3>
             <p>유치부·초등 저학년 눈높이에 맞춘 체육 활동. 유아체육과 줄넘기를 함께 챙기며, 어릴 때부터 운동이 즐거운 습관이 되도록 이끌어 줍니다.</p>
-            <a class="card-link" href="tel:031-559-1133" aria-label="유아체육·학교체육 전화 상담 031-559-1133">전화 상담 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <div class="card-links">
+              <a class="card-link card-link--more" href="programs/kids/" aria-label="진접 유아체육 페이지 자세히 보기">자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="card-link card-link--tel" href="tel:031-559-1133" aria-label="유아체육·학교체육 전화 상담 031-559-1133"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            </div>
           </article>
         </div>
 
@@ -3172,11 +3209,13 @@
               <span class="pf-tag pf-tag--kids">유아체육</span>
               <strong>유치부·초등 저학년 눈높이</strong>
               <p>아이의 발달 단계에 맞춘 놀이형 체육 활동으로, 운동이 즐거운 습관이 되도록 이끌어 줍니다.</p>
+              <a class="card-link pf-link" href="programs/kids/" aria-label="진접 유아체육 페이지 자세히 보기">유아체육 자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </li>
             <li>
               <span class="pf-tag pf-tag--rope">줄넘기</span>
               <strong>온몸을 고루 움직이는 기본 운동</strong>
               <p>줄넘기는 하이스포츠센터가 특히 강조하는 종목입니다. 리듬감과 기초 체력을 함께 키우고, 점프와 스트레칭으로 바른 자세를 다져 줍니다.</p>
+              <a class="card-link pf-link" href="programs/jumprope/" aria-label="진접 음악줄넘기 페이지 자세히 보기">음악줄넘기 자세히 보기 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </li>
           </ul>
         </div>
@@ -3700,6 +3739,13 @@
             </span>
           </div>
           <p class="footer-desc">한곳에서 배우고, 안전하게 귀가하는 진접 유소년 스포츠 전문 센터. 유아체육·줄넘기·태권도·풋살(축구)·야구 | 유치·초·중·고.</p>
+          <ul class="footer-programs" aria-label="종목별 페이지 바로가기">
+            <li><a href="programs/kids/">유아체육 페이지</a></li>
+            <li><a href="programs/jumprope/">음악줄넘기 페이지</a></li>
+            <li><a href="programs/taekwondo/">태권도 페이지</a></li>
+            <li><a href="programs/futsal/">풋살 페이지</a></li>
+            <li><a href="programs/baseball/">야구 페이지</a></li>
+          </ul>
         </div>
 
         <div>
