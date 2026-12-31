@@ -706,6 +706,23 @@
 
     .header-cta { white-space: nowrap; }
 
+    /* 헤더 유튜브 공식 채널 아이콘 버튼 */
+    .header-yt {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: #FF0000;
+      color: #fff;
+      box-shadow: 0 6px 14px rgba(255, 0, 0, .24);
+      transition: transform .18s ease, background-color .18s ease, box-shadow .18s ease;
+    }
+    .header-yt:hover { background: #CC0000; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(255, 0, 0, .28); }
+    .header-yt:active { transform: translateY(0); }
+    .header-yt .icon { width: 20px; height: 20px; }
+
     .nav-toggle {
       display: none;
       place-items: center;
@@ -2139,6 +2156,7 @@
 
     .contact-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
     .contact-btns .btn { padding: 12px 18px; font-size: .92rem; }
+    .contact-btns .btn-youtube { white-space: nowrap; }
 
     .location-visual {
       position: relative;
@@ -2311,6 +2329,10 @@
       .coach-body { padding: 0; }
     }
 
+    @media (max-width: 940px) {
+      .main-nav a { padding: 9px 8px; font-size: .86rem; }
+    }
+
     @media (max-width: 700px) {
       .coach-grid { grid-template-columns: 1fr; }
     }
@@ -2396,12 +2418,14 @@
 
     @media (max-width: 640px) {
       .container { padding-inline: 16px; }
-      .header-inner { height: 60px; gap: 6px; }
+      .header-inner { height: 60px; gap: 4px; }
       .brand { gap: 8px; }
       .brand-mark { width: 50px; height: 34px; }
-      .brand-text strong { font-size: .95rem; letter-spacing: -0.03em; }
+      .brand-text strong { font-size: .95rem; letter-spacing: -0.03em; overflow: hidden; text-overflow: ellipsis; }
       .brand-text small { display: none; }
-      .header-cta { padding: 9px 14px; font-size: .86rem; gap: 5px; }
+      .header-cta { padding: 9px 12px; font-size: .86rem; gap: 5px; }
+      .header-yt { width: 32px; height: 32px; }
+      .header-yt .icon { width: 16px; height: 16px; }
       .nav-toggle { width: 40px; height: 40px; }
       .btn-extra { display: none; }
 
@@ -2460,7 +2484,7 @@
       .location-visual { padding: 28px 22px; border-radius: 20px; }
       .contact-btns { gap: 8px; }
       .contact-btns .btn { flex: 1 1 calc(50% - 8px); padding: 12px 10px; font-size: .88rem; }
-      .contact-btns .btn--wide { flex-basis: 100%; }
+      .contact-btns .btn--wide, .contact-btns .btn--wide-sm { flex-basis: 100%; }
 
       .notice-bar { gap: 8px; padding: 8px 12px; font-size: .82rem; }
       .notice-bar-dates { display: none; }
@@ -2478,6 +2502,15 @@
       .footer-bottom { flex-direction: column; }
     }
 
+    @media (max-width: 400px) {
+      .header-inner { gap: 3px; }
+      .brand-mark { width: 46px; height: 32px; }
+      .brand-text strong { font-size: .9rem; }
+      .header-cta { padding: 9px 10px; }
+      .header-yt { width: 30px; height: 30px; }
+      .header-yt .icon { width: 15px; height: 15px; }
+    }
+
     @media (max-width: 480px) {
       .mascot-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
       .mascot-card { border-radius: 20px; }
@@ -2487,9 +2520,12 @@
     }
 
     @media (max-width: 360px) {
+      .header-inner { gap: 3px; }
       .brand-mark { width: 44px; height: 30px; }
       .brand-text strong { font-size: .88rem; }
-      .header-cta { padding: 8px 11px; font-size: .8rem; }
+      .header-cta { padding: 8px 9px; font-size: .8rem; }
+      .header-yt { width: 30px; height: 30px; }
+      .header-yt .icon { width: 15px; height: 15px; }
     }
 
     /* =========================================================
@@ -2723,6 +2759,8 @@
         <svg class="icon icon-sm" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담
       </a>
 
+      <a class="header-yt" href="https://www.youtube.com/channel/UCPuQYHgLr3Czqr_4dhdrDxw" target="_blank" rel="noopener noreferrer" aria-label="유튜브 @하이스포츠센터"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="메뉴 열기">
         <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
         <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
@@ -2754,6 +2792,7 @@
               <a class="btn btn-sms btn-sms--stack" href="sms:010-2174-4142"><span class="btn-sms-main"><svg class="icon icon-sm" aria-hidden="true"><use href="#i-message"/></svg>문자 상담 010-2174-4142</span><small>밤시간·수업 중 문자 문의 환영</small></a>
               <div class="hero-cta-sub">
                 <a class="btn btn-outline" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="btn btn-youtube" href="https://www.youtube.com/channel/UCPuQYHgLr3Czqr_4dhdrDxw" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-youtube"/></svg>유튜브 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
                 <!-- 카톡: open.kakao.com 링크가 오면 이 버튼을 <a href="https://open.kakao.com/o/XXXX" target="_blank" rel="noopener noreferrer">카톡 상담하기</a>로 바꾸면 바로 카톡 직행 버튼이 됩니다. -->
                 <button type="button" class="btn-copy-kakao" data-copy-phone="010-2174-4142" aria-label="카톡 상담용 번호 010-2174-4142 복사"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>카톡 번호 복사</button>
               </div>
@@ -3625,6 +3664,7 @@
               <a class="btn btn-naver" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">네이버지도<span class="btn-extra">에서 찾기</span> <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
               <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EC%A7%84%EC%A0%91%EC%9D%8D%20%EC%A3%BC%EA%B3%A1%EB%A1%9C%20129" target="_blank" rel="noopener noreferrer">구글 지도에서 보기 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
               <a class="btn btn-ghost" href="https://blog.naver.com/hisportscenter" target="_blank" rel="noopener noreferrer">네이버 블로그 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-youtube btn--wide-sm" href="https://www.youtube.com/channel/UCPuQYHgLr3Czqr_4dhdrDxw" target="_blank" rel="noopener noreferrer"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-youtube"/></svg>유튜브 @하이스포츠센터 <svg class="icon icon-sm" aria-hidden="true"><use href="#i-external"/></svg></a>
             </div>
           </div>
 
