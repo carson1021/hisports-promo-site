@@ -59,7 +59,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
   <!-- ===== 대표 이미지 미리 불러오기 (LCP 최적화) ===== -->
-  <link rel="preload" as="image" href="images/hero-banner.webp" type="image/webp">
+  <link rel="preload" as="image" href="images/hero-banner-navy.webp" type="image/webp">
 
   <!-- ===== Schema.org 구조화 데이터 1: 지역 스포츠 시설 ===== -->
   <script type="application/ld+json">
@@ -72,7 +72,7 @@
     "description": "경기도 남양주시 진접읍 주곡로 129(주곡중학교 뒤편)에 위치한 유소년 스포츠 전문 센터. 진접 유아체육·줄넘기와 태권도·풋살(축구)·야구·유아(학교)체육을 유치·초·중·고 대상으로 운영하며, 매회 동승자 탑승 보장 안전 등·하원과 등록회원 전용 무료 돌봄을 제공합니다.",
     "url": "https://hisports-promo-site.vercel.app/",
     "image": [
-      "https://hisports-promo-site.vercel.app/images/hero-banner.png",
+      "https://hisports-promo-site.vercel.app/images/hero-banner-navy.png",
       "https://hisports-promo-site.vercel.app/images/haidal-trio.png",
       "https://hisports-promo-site.vercel.app/images/winter-special.png"
     ],
@@ -209,7 +209,7 @@
       "url": "https://hisports-promo-site.vercel.app/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-black.png"
+        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-header.png"
       }
     }
   }
@@ -237,7 +237,7 @@
       "url": "https://hisports-promo-site.vercel.app/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-black.png"
+        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-header.png"
       }
     }
   }
@@ -265,7 +265,7 @@
       "url": "https://hisports-promo-site.vercel.app/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-black.png"
+        "url": "https://hisports-promo-site.vercel.app/images/logo-hi-header.png"
       }
     }
   }
@@ -673,8 +673,10 @@
       min-width: 0;
       border-radius: 12px;
     }
-    .brand-mark { width: 58px; height: 40px; flex: none; }
-    .brand-mark svg, .brand-mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .brand-mark { flex: none; display: block; }
+    .brand-mark svg { display: block; width: 58px; height: 40px; object-fit: contain; }
+    /* 상단·하단 로고는 높이만 지정하고 폭은 원본 비율(auto)로 둔다 — 찌그러짐 방지 */
+    .brand-mark img { display: block; height: 40px; width: auto; max-width: 160px; object-fit: contain; }
     .brand-text { display: flex; flex-direction: column; line-height: 1.18; min-width: 0; }
     .brand-text strong {
       font-size: 1.05rem;
@@ -927,8 +929,8 @@
     }
     .hero-media img {
       width: 100%;
-      aspect-ratio: 1493 / 640;
-      object-fit: cover;
+      aspect-ratio: 966 / 300;
+      object-fit: contain;
     }
 
     /* =========================================================
@@ -2420,7 +2422,7 @@
       .container { padding-inline: 16px; }
       .header-inner { height: 60px; gap: 4px; }
       .brand { gap: 8px; }
-      .brand-mark { width: 50px; height: 34px; }
+      .brand-mark img { height: 34px; }
       .brand-text strong { font-size: .95rem; letter-spacing: -0.03em; overflow: hidden; text-overflow: ellipsis; }
       .brand-text small { display: none; }
       .header-cta { padding: 9px 12px; font-size: .86rem; gap: 5px; }
@@ -2504,7 +2506,7 @@
 
     @media (max-width: 400px) {
       .header-inner { gap: 3px; }
-      .brand-mark { width: 46px; height: 32px; }
+      .brand-mark img { height: 32px; }
       .brand-text strong { font-size: .9rem; }
       .header-cta { padding: 9px 10px; }
       .header-yt { width: 30px; height: 30px; }
@@ -2521,8 +2523,9 @@
 
     @media (max-width: 360px) {
       .header-inner { gap: 3px; }
-      .brand-mark { width: 44px; height: 30px; }
-      .brand-text strong { font-size: .88rem; }
+      .brand { gap: 6px; }
+      .brand-mark img { height: 28px; }
+      .brand-text strong { font-size: .86rem; }
       .header-cta { padding: 8px 9px; font-size: .8rem; }
       .header-yt { width: 30px; height: 30px; }
       .header-yt .icon { width: 15px; height: 15px; }
@@ -2737,7 +2740,7 @@
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="진접 하이스포츠센터 — 맨 위로">
         <span class="brand-mark" aria-hidden="true">
-          <img src="images/logo-hi-black.png" width="260" height="142" alt="">
+          <img src="images/logo-hi-header.png" width="1200" height="669" alt="">
         </span>
         <span class="brand-text">
           <strong>진접 하이스포츠센터</strong>
@@ -2803,8 +2806,8 @@
 
           <figure class="hero-media">
             <picture>
-              <source srcset="images/hero-banner.webp" type="image/webp">
-              <img src="images/hero-banner.png" width="1493" height="640" alt="진접 하이스포츠센터 타이틀 배너 — HI SPORTS CENTER, 태권도·풋살·야구 | 유치·초·중·고 종합스포츠센터, 031-559-1133, 진접읍 주곡로 129, 매회 동승자 탑승 보장" fetchpriority="high" decoding="async">
+              <source srcset="images/hero-banner-navy.webp" type="image/webp">
+              <img src="images/hero-banner-navy.png" width="966" height="300" alt="진접 하이스포츠센터 네이비 타이틀 배너 — 한곳에서 배우고, 안전하게 귀가하는 진접 하이스포츠센터, 유아체육·줄넘기·태권도·풋살(축구)·야구, 등록회원 전용 무료 돌봄·매회 동승자 탑승·쾌적한 실내 수업, HI SPORTS CENTER 로고, 031-559-1133, 남양주시 진접읍 주곡로 129" fetchpriority="high" decoding="async">
             </picture>
           </figure>
         </div>
@@ -3689,7 +3692,7 @@
         <div>
           <div class="footer-brand">
             <span class="brand-mark" aria-hidden="true">
-              <img src="images/logo-hi-white.png" width="260" height="142" loading="lazy" decoding="async" alt="">
+              <img src="images/logo-hi-footer.png" width="1200" height="669" loading="lazy" decoding="async" alt="">
             </span>
             <span class="brand-text">
               <strong>진접 하이스포츠센터</strong>
